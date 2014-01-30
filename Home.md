@@ -33,12 +33,14 @@ Ozone Widget Framework (OWF) is a web application and the framework used to run 
 In your Neon project directory, create a gradle.properties file with the following lines:
 
 >org.gradle.jvmargs=-Xmx1024m -XX:MaxPermSize=256m 
+
 >org.gradle.daemon=true 
+
 >NEON_SERVER='path to your Tomcat installation'
 
 ### Sample Data Set
 We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
-> mongoimport --db sampleDB --collection sampleTable --file <path to sampleData.json>
+> mongoimport --db sampleDB --collection sampleTable --file &lt;path to sampleData.json&gt;
 
 sampleData.json is located in the root level of the neon project.
 ### Deploying Neon
@@ -81,9 +83,10 @@ The map widget shows the data as both points and densities over a geographic loc
 The points on the default layer can be sized by any numeric field. If none is chosen, they will simply be sized by the count - the number of times that a location appears in the data. The points can be colored by any categorical columns within the data. 
 ### Query Builder 
 Instead of composing queries through a SQL like javascript API that exists in Neon-client, a user may compose a query by writing text based queries. The text based query language is being developed to achieve this goal. Users may query various data stores and display results in an interactive table.
-Example query with a database named 'database' and a table within that database named 'table'::
+Example query with a database named 'database' and a table within that database named 'table':
 
 >use database;
+
 >select * from table limit 10;
 
 ### Table 
@@ -111,15 +114,17 @@ For example, in order to set the date option for the circular heat chart using t
 
 >sampleDB,sampleTable,CircularHeat,[date:time]
 
-
 After creating the appropriate bundle.csv file, run the main DatasetMetadataScript.groovy located in metadata project. The widgets will then use this configuration when the active dataset changes.
 
 ## Additional Configuration and Data Sets
-One of the most powerful features of Neon is that it can work with arbitrary data sets without redeploying the application. Neon is initially configured to look for data in mongo hosted at 'localhost', and to look for data in shark hosted at 'shark'. One can easily configure these locations by creating a neon.properties file in the <Tomcat Installation>/lib directory with the following properties:
+One of the most powerful features of Neon is that it can work with arbitrary data sets without redeploying the application. Neon is initially configured to look for data in mongo hosted at 'localhost', and to look for data in shark hosted at 'shark'. One can easily configure these locations by creating a neon.properties file in the &lt;Tomcat Installation&gt;/lib directory with the following properties:
 
->mongo.hosts=<mongo host>
->hive.host=<shark host>
+>mongo.hosts=&lt;mongo host&gt;
+
+>hive.host=&lt;shark host&gt;
+
 >neon.url=https://localhost:9443/neon
+
 >owf.url=https://localhost:8443/owf
 
 After this is configured, you may load additional data into mongo or shark. Using the Filter Builder widget, connecting to the data source will allow one to see any data set imported in the given data store. Neon widgets can interact with this new data set at runtime without redeployment!
