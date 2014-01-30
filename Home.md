@@ -78,7 +78,7 @@ Simply paste the descriptor URL, click load and then click apply. Then go to the
 ### Filter Builder 
 The filter builder widget gives a user a visual way to set the current data store (mongo or shark) and data set (the database and table or collection). It also provides a way to set arbitrary filters on data that take the form of a SQL WHERE clause (column name, operator, value). Once the database and table are selected in the filter builder widget, the other widgets will receive and load the data from the specified data set. A data set must be chosen in the filter builder widget before any of the other widgets can be used.
 ### Bar Chart 
-The barchart Widget displays a histogram of arbitrary categorical data. This can be useful to compare categories of data over a generic y axis value.
+The barchart widget displays a histogram of arbitrary categorical data. This can be useful to compare categories of data over a generic y axis value.
 ### Circular Heat Chart
 The circular heat chart shows a heatmap of events, divided by the day of the week and time of the day. Users can understand at what times events are occurring relative to other events.
 ### Map 
@@ -95,7 +95,7 @@ Example query with a database named 'database' and a table within that database 
 ### Table 
 The table widget allows users to view data in tabular format. The table supports any number of columns and rows (browser memory permitting) and allows for sortable columns.
 ### Timeline 
-The timeline Widget displays a histogram of data as it changes over time. It is built generically to point to different data sets and display different types of data and time granularity, configurable on the fly. A user can filter out time periods and any Neon-enabled widget can react to this filter. The sliders at the bottom of the timeline can be used to select a certain time period.
+The timeline widget displays a histogram of data as it changes over time. It is built generically to point to different data sets and display different types of data and time granularity, configurable on the fly. A user can filter out time periods and any Neon-enabled widget can react to this filter. The sliders at the bottom of the timeline can be used to select a certain time period.
 The x-axis field must be a column in the data containing dates.
 
 redraw bounds: After moving the sliders at the bottom, press this button to redraw the timeline based on the new time period selected.
