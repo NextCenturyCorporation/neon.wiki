@@ -36,7 +36,7 @@ In your Neon project directory, create a gradle.properties file with the followi
 
 >org.gradle.daemon=true 
 
->NEON_SERVER='path to your Tomcat installation'
+>NEON_SERVER=lt;path to tomcat installation&gt;
 
 ### Sample Data Set
 We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
