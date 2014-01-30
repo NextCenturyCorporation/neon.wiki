@@ -48,7 +48,10 @@ In this demo, we are going to run Neon and the visualization war files out of on
 
 Make sure your Tomcat instance is SSL enabled. A good guide for this can be found here: http://www.mulesoft.com/tcat/tomcat-ssl
 
-Next, navigate to the Neon project directory and run the command "./gradlew clean build deployToTomcat" (just gradle clean build deployToTomcat if you opted to locally install gradle). This command will package the Neon and the visualization widgets into war files and copy them into Tomcat's webapps directory.
+Next, navigate to the Neon project directory and run the command 
+> gradlew clean build deployToTomcat 
+
+(Just use gradle clean build deployToTomcat if you opted to locally install gradle). This command will package the Neon and the visualization widgets into war files and copy them into Tomcat's webapps directory.
 
 Now you are all set to begin running Neon! First OWF must be started. This can be done by browsing to the OWF Tomcat directory and running 
 >./bin/catalina.sh run. 
