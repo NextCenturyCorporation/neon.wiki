@@ -4,6 +4,8 @@ Neon consists of two components:
 * The Data Access API is a database-agnostic abstraction layer for executing queries using a SQL-like language. This allows developers to focus on developing their applications without getting bogged down by the database-specific constructs. Neon queries can be specified through a JavaScript library or RESTful endpoints, which provides maximum flexibility for developers.
 * The Interaction API provides a way for disparate components to communicate with each other about user actions so that developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
 
+Learn more at http://neonframework.org
+
 # Purpose
 This guide will take you through the process of setting up Neon within OWF, allowing you to see an interactive demo of Neon. The demo will show how generic visualization applications can make use of Neon to query, aggregate, filter, and select data from an ad hoc data source. These applications can perform these operations in a variety of ways most suitable for their needs.
 ## External Dependencies
