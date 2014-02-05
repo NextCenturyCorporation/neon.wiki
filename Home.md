@@ -105,22 +105,25 @@ redraw bounds: After moving the sliders at the bottom, press this button to redr
 reset time period: Press this button to redraw the timeline based on the initial time period, before the sliders were moved.
 
 ## Using Configuration Bundles 
-Configuration bundles are a convenient feature of Neon that help users to save time by automatically configuring the options for each widget when a new database and table are selected. To use navigate to metadata/src/main/resources and create a bundle.csv file. Using bundle.csv.sample as a guide, one can configure the dropdown settings on the widgets by adding lines in the following format.
+Configuration bundles are a convenient feature of Neon that help users to save time by automatically configuring the options for each widget when a new database and table are selected. When neon starts up, it looks for a file named Metadata.groovy on its classpath. For instance, tt can be dropped into <Tomcat Installation>/lib.
 
->database,table,widget,[key:value,key:value]
+Metadata files can be generated automatically from mongo databases or manually created. The top level neon directory contains a [Metadata.groovy.sample](https://github.com/NextCenturyCorporation/neon/blob/master/Metadata.groovy.sample) file to use as a template.
 
-* database: The name of the database containing the data.
-* table: The name of the table containing the data.
-* widget: The name of the widget containing the data. Valid names are listed in the bundle.csv.sample file
-* key: The id of the dropdown in the widget jsp.
-* value: The column name in the data that should be mapped to that dropdown id.
+The metadata file has 3 sections:
 
-For example, in order to set the date option for the circular heat chart using the kiva loans database, for example, simply add the following line to the bundle.csv file:
+* init - The "init" section contains any data that widgets use as part of their startup.
+* columns -  The "columns" section contains any information identifying the data type of a particular column in a database/table pair
+* widgets - The "widgets" section defines mappings for a particular dataset and specifies which HTML elements will default to which values
 
->sampleDB,sampleTable,CircularHeat,[date:time]
+More details are provided in the [Metadata.groovy.sample](https://github.com/NextCenturyCorporation/neon/blob/master/Metadata.groovy.sample)
 
-After creating the appropriate bundle.csv file, run the main DatasetMetadataScript.groovy located in metadata project. The widgets will then use this configuration when the active dataset changes.
+### columns metadata generation
 
+The "columns" section of the metadata can be automatically generated for a mongo database/table by running the following command:
+
+>gradlew generateMongoDatabaseMetadata -PmetadataDatabase=&lt;database&gt; -PmetadataTable=&lt;table&gt; -PmetadataOutputFile=&lt;output-file&gt; -PmetadataHost=&lt;mongo-host&gt; -PmetadataPort=&lt;mongo-port&gt;
+
+The host and port are optional and will default to localhost/27017
 ## Additional Configuration and Data Sets
 One of the most powerful features of Neon is that it can work with arbitrary data sets without redeploying the application. Neon is initially configured to look for data in mongo hosted at 'localhost', and to look for data in shark hosted at 'shark'. One can easily configure these locations by creating a neon.properties file in the &lt;Tomcat Installation&gt;/lib directory with the following properties:
 
