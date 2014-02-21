@@ -122,17 +122,3 @@ More details are provided in the [Metadata.groovy.sample](https://github.com/Nex
 The "columns" section of the metadata can be automatically generated for a mongo database/table by running the following command:
 
 >gradlew generateMongoDatabaseMetadata -PmetadataDatabase=&lt;database&gt; -PmetadataTable=&lt;table&gt; -PmetadataOutputFile=&lt;output-file&gt; -PmetadataHost=&lt;mongo-host&gt; -PmetadataPort=&lt;mongo-port&gt;
-
-The host and port are optional and will default to localhost/27017
-## Additional Configuration and Data Sets
-One of the most powerful features of Neon is that it can work with arbitrary data sets without redeploying the application. Neon is initially configured to look for data in mongo hosted at 'localhost', and to look for data in shark hosted at 'shark'. One can easily configure these locations by creating a neon.properties file in the &lt;Tomcat Installation&gt;/lib directory with the following properties:
-
->mongo.hosts=&lt;mongo host&gt;
-
->hive.host=&lt;shark host&gt;
-
->neon.url=https://localhost:9443/neon
-
->owf.url=https://localhost:8443/owf
-
-After this is configured, you may load additional data into mongo or shark. Using the Filter Builder widget, connecting to the data source will allow one to see any data set imported in the given data store. Neon widgets can interact with this new data set at runtime without redeployment!
