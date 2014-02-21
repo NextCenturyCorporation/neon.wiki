@@ -40,18 +40,27 @@ In your Neon project directory, create a gradle.properties file with the followi
 
 >NEON_SERVER=&lt;path to tomcat installation&gt;
 
-### URL configuration
-neon defaults to looking for the neon server at https://localhost:9443/neon and if using owf, it looks for owf at https://localhost:8443/owf
-These URLs can be changed by creating a file called neon.properties and putting it on neon's classpath, such as in &lt;tomcat-dir&gt;/lib and add the following properties:
->neon.url=&lt;neon-url&gt;
-
->owf.url=&lt;owf-url&gt;
-
 ### Sample Data Set
 We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
 > mongoimport --db sampleDB --collection sampleTable --file &lt;path to sampleData.json&gt;
 
 sampleData.json is located in the root level of the neon project.
+
+### Taglib URL configuration
+neon provides taglibs that widgets can use to point to the neon and owf urls. those taglibs are:
+>&lt;neon:neon-url/&gt; - points to neon url
+
+>&lt;neon:owf-url/&gt; - points to owf url
+
+>&lt;neon:hidden-neon-server/&gt; - creates a hidden field with the neon-server URL
+
+The values for these URLs can be configured by creating a file named neon.properties that is available on neon's classpath, such as in the &lt;tomcat&gt;/lib directory. The following properties can be configured:
+>neon.url
+
+>owf.url
+
+If not specified, the default value for neon.url will be https://localhost:9443/neon and owf.url at https://localhost:8443/owf
+
 ### Deploying Neon
 In this demo, we are going to run Neon and the visualization war files out of one Tomcat installation, and OWF out of a separate Tomcat installation that ships with the OWF distribution. You will need to configure your non-OWF Tomcat instance to run on ports that do not collide with the OWF distribution. To do this, head to your Tomcat installation's conf directory. There is a file called server.xml that needs to be modified. Make sure that SSLEnabled=”true.” Additionally, change every instance of the following: “8443” to “9443,” “8080” to “9080,” “8005” to “9005,” and “8009” to “9009.” This will ensure that this instance of Tomcat will not conflict with the OWF Tomcat.
 
