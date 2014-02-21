@@ -40,6 +40,13 @@ In your Neon project directory, create a gradle.properties file with the followi
 
 >NEON_SERVER=&lt;path to tomcat installation&gt;
 
+### URL configuration
+neon defaults to looking for the neon server at https://localhost:9443/neon and if using owf, it looks for owf at https://localhost:8443/owf
+These URLs can be changed by creating a file called neon-override.properties and putting it in the directory <user-home>/neon, and add the following properties:
+>neon.url=&lt;neon-url&gt;
+
+>owf.url=&lt;owf-url&gt;
+
 ### Sample Data Set
 We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
 > mongoimport --db sampleDB --collection sampleTable --file &lt;path to sampleData.json&gt;
