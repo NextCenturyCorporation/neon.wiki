@@ -42,7 +42,7 @@ In your Neon project directory, create a gradle.properties file with the followi
 
 ### URL configuration
 neon defaults to looking for the neon server at https://localhost:9443/neon and if using owf, it looks for owf at https://localhost:8443/owf
-These URLs can be changed by creating a file called neon.properties and putting it on neon's classpath, such as in &lt;<tomcat-dir>/lib&gt; and add the following properties:
+These URLs can be changed by creating a file called neon.properties and putting it on neon's classpath, such as in &lt;tomcat-dir&gt;/lib and add the following properties:
 >neon.url=&lt;neon-url&gt;
 
 >owf.url=&lt;owf-url&gt;
