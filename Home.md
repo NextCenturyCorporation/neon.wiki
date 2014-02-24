@@ -61,6 +61,9 @@ The values for these URLs can be configured by creating a file named neon.proper
 
 If not specified, the default value for neon.url will be https://localhost:9443/neon and owf.url at https://localhost:8443/owf
 
+### Autocomplete hostnames
+If you are using the neon filter builder widget, that will also look at neon.properties for a property named `hostnames` and use that to populate the autocompletion for the database hosts.
+
 ### Deploying Neon
 In this demo, we are going to run Neon and the visualization war files out of one Tomcat installation, and OWF out of a separate Tomcat installation that ships with the OWF distribution. You will need to configure your non-OWF Tomcat instance to run on ports that do not collide with the OWF distribution. To do this, head to your Tomcat installation's conf directory. There is a file called server.xml that needs to be modified. Make sure that SSLEnabled=”true.” Additionally, change every instance of the following: “8443” to “9443,” “8080” to “9080,” “8005” to “9005,” and “8009” to “9009.” This will ensure that this instance of Tomcat will not conflict with the OWF Tomcat.
 
