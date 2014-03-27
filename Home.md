@@ -1,3 +1,5 @@
+*Note: Our documentation is a work in progress. We are also building some new visualization demos. Check back for updated documentation soon.*
+
 # Overview  
 Neon is a technology-agnostic composition framework for data and visualizations in a common browser-based display and interaction environment. It facilitates the development of rich data exploration applications through domain-specific combinations of generic, reusable components.
 Neon consists of two components:
@@ -7,7 +9,8 @@ Neon consists of two components:
 Learn more at http://neonframework.org
 
 # Purpose
-This guide will take you through the process of setting up Neon within OWF, allowing you to see an interactive demo of Neon. The demo will show how generic visualization applications can make use of Neon to query, aggregate, filter, and select data from an ad hoc data source. These applications can perform these operations in a variety of ways most suitable for their needs.
+This guide will take you through the process of setting up a Neon demonstration, allowing you to see an interactive demo of Neon.
+
 ## External Dependencies
 ### Java JDK
 http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
@@ -26,10 +29,7 @@ https://github.com/isaacs/npm.
 Neon uses gradle as its build system. Installing gradle is optional, as the gradle wrapper can be used instead. If you would like to install gradle, it can be downloaded at the following link: http://www.gradle.org/downloads. 
 ### Mongo
 Mongo is one of the database systems that Neon supports. Mongo (version 2.4+ is required) can be downloaded at the following link: http://www.mongodb.org/downloads.
-### Tomcat  
-Tomcat (version 7 is required) can be downloaded at the following link: http://tomcat.apache.org/download-70.cgi.
-### OWF
-Ozone Widget Framework (OWF) is a web application and the framework used to run Neon's widgets. OWF can be downloaded at the following link: https://www.owfgoss.org/download.html.
+
 ## Initial Setup
 ### Gradle Properties 
 In your Neon project directory, create a gradle.properties file with the following lines:
@@ -46,85 +46,14 @@ We have provided a small sample data set that can be used to show visualization 
 
 sampleData.json is located in the root level of the neon project.
 
-### Taglib URL configuration
-neon provides taglibs that widgets can use to point to the neon and owf urls. those taglibs are:
->&lt;neon:neon-url/&gt; - points to neon url
+### Running the demo
+The demo can be run from the neon source code by running
+> gradle jettyRun
 
->&lt;neon:owf-url/&gt; - points to owf url
-
->&lt;neon:hidden-neon-server/&gt; - creates a hidden field with the neon-server URL
-
-The values for these URLs can be configured by creating a file named neon.properties that is available on neon's classpath, such as in the &lt;tomcat&gt;/lib directory. The following properties can be configured:
->neon.url
-
->owf.url
-
-If not specified, the default value for neon.url will be https://localhost:9443/neon and owf.url at https://localhost:8443/owf
-
-### Autocomplete hostnames
-If you are using the neon filter builder widget, that will also look at neon.properties for a property named `hostnames` and use that to populate the autocompletion for the database hosts.
-
-### Deploying Neon
-In this demo, we are going to run Neon and the visualization war files out of one Tomcat installation, and OWF out of a separate Tomcat installation that ships with the OWF distribution. You will need to configure your non-OWF Tomcat instance to run on ports that do not collide with the OWF distribution. To do this, head to your Tomcat installation's conf directory. There is a file called server.xml that needs to be modified. Make sure that SSLEnabled=”true.” Additionally, change every instance of the following: “8443” to “9443,” “8080” to “9080,” “8005” to “9005,” and “8009” to “9009.” This will ensure that this instance of Tomcat will not conflict with the OWF Tomcat.
-
-Make sure your Tomcat instance is SSL enabled. A good guide for this can be found here: http://www.mulesoft.com/tcat/tomcat-ssl
-
-Next, navigate to the Neon project directory and run the command 
-> gradlew clean build deployToTomcat 
-
-(Just use gradle clean build deployToTomcat if you opted to locally install gradle). This command will package the Neon and the visualization widgets into war files and copy them into Tomcat's webapps directory.
-
-Now you are all set to begin running Neon! First OWF must be started. This can be done by browsing to the OWF Tomcat directory and running 
->./bin/catalina.sh run. 
-
-(These instructions can also be found in Step 2 on the OWF “Get Started” site:  https://www.owfgoss.org/getstarted.html ). Next, Neon can be started in the same way. In a new terminal window, browse to the Tomcat directory that you just installed and run the same command: 
->./bin/catalina.sh run
-
-Open https://localhost:8443/owf/ in any supported browser and login using the default username “testAdmin1” and password ”password.” (These instructions can also be found in Step 3 on the OWF “Get Started” site: https://www.owfgoss.org/getstarted.html).
-
-## Adding Widgets to OWF 
-In OWF, click on the Administration icon, then click on Widgets. Click on the Create button in the lower left corner to add a new widget. The Neon widgets can easily be imported using descriptor URLs.
-The descriptor URL for each Neon widget is listed below.
-* Bar Chart: https://localhost:9443/charts/barchart_owfdescriptor.html 
-* Circular Heat Chart: https://localhost:9443/circularheat/circularheat_owfdescriptor.html 
-* Filter Builder: https://localhost:9443/filter-builder/filter_owfdescriptor.html 
-* Map: https://localhost:9443/map/map_owfdescriptor.html 
-* Query Builder: https://localhost:9443/query-builder/builder_owfdescriptor.html 
-* Table: https://localhost:9443/tables/table_owfdescriptor.html 
-* Timeline: https://localhost:9443/charts/timeline_owfdescriptor.html
-
-Simply paste the descriptor URL, click load and then click apply. Then go to the Users tab at the top of the Widget Editor to add the widget for certain users. Click add, then select to which users you would like the widget to be available. Now your widget is ready to use!
-
-## Widget Descriptions
-### Filter Builder 
-The filter builder widget gives a user a visual way to set the current data store (mongo or shark) and data set (the database and table or collection). It also provides a way to set arbitrary filters on data that take the form of a SQL WHERE clause (column name, operator, value). Once the database and table are selected in the filter builder widget, the other widgets will receive and load the data from the specified data set. A data set must be chosen in the filter builder widget before any of the other widgets can be used.
-### Bar Chart 
-The barchart widget displays a histogram of arbitrary categorical data. This can be useful to compare categories of data over a generic y axis value.
-### Circular Heat Chart
-The circular heat chart shows a heatmap of events, divided by the day of the week and time of the day. Users can understand at what times events are occurring relative to other events.
-### Map 
-The map widget shows the data as both points and densities over a geographic location. Users can understand in which locations events are occurring relative to other events.
-The points on the default layer can be sized by any numeric field. If none is chosen, they will simply be sized by the count - the number of times that a location appears in the data. The points can be colored by any categorical columns within the data. 
-### Query Builder 
-Instead of composing queries through a SQL like javascript API that exists in Neon-client, a user may compose a query by writing text based queries. The text based query language is being developed to achieve this goal. Users may query various data stores and display results in an interactive table.
-Example query with a database named 'database' and a table within that database named 'table':
-
->use database;
-
->select * from table limit 10;
-
-### Table 
-The table widget allows users to view data in tabular format. The table supports any number of columns and rows (browser memory permitting) and allows for sortable columns.
-### Timeline 
-The timeline widget displays a histogram of data as it changes over time. It is built generically to point to different data sets and display different types of data and time granularity, configurable on the fly. A user can filter out time periods and any Neon-enabled widget can react to this filter. The sliders at the bottom of the timeline can be used to select a certain time period.
-The x-axis field must be a column in the data containing dates.
-
-redraw bounds: After moving the sliders at the bottom, press this button to redraw the timeline based on the new time period selected.
-
-reset time period: Press this button to redraw the timeline based on the initial time period, before the sliders were moved.
+Navigate to http://localhost:8080/neon/examples. This will show you a list of the example applications. Click on any of them and you should see data appear. These are not visualization examples but illustrate the usage of the API.
 
 ## Using Configuration Bundles 
-Configuration bundles are a convenient feature of Neon that help users to save time by automatically configuring the options for each widget when a new database and table are selected. When neon starts up, it looks for a file named Metadata.groovy on its classpath. For instance, tt can be dropped into <Tomcat Installation>/lib.
+Configuration bundles are a convenient feature of Neon that help users to save time by automatically configuring the options for each widget when a new database and table are selected. When neon starts up, it looks for a file named Metadata.groovy on its classpath. For instance, tt can be dropped into <Tomcat Installation>/lib. They are not used in this demo but are available for your applications.
 
 Metadata files can be generated automatically from mongo databases or manually created. The top level neon directory contains a [Metadata.groovy.sample](https://github.com/NextCenturyCorporation/neon/blob/master/Metadata.groovy.sample) file to use as a template.
 
