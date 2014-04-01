@@ -42,7 +42,7 @@ In your Neon project directory, create a gradle.properties file with the followi
 
 ### Sample Data Set
 We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
-> mongoimport --db sampleDB --collection sampleTable --file &lt;path to sampleData.json&gt;
+> mongoimport --db mydb --collection sample --file &lt;path to sampleData.json&gt;
 
 sampleData.json is located in the root level of the neon project.
 
