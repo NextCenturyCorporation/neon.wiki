@@ -11,7 +11,7 @@ Ideally, this environment would allow analysts the freedom to bring in any tool 
 ## Neon ##
 ![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
 
-Neon is a software platform designed to help integrate your visualizations with your data. Neon itself does not provide any user interface components. Neon itself does not provide any user interface components. Instead, Neon shines under-the-hood by removing the pressure from developers to figure out *how* to make different components work together and allowing them to focus more on the fun stuff, like creating valuable data exploration applications and workflows.
+Neon is a software platform designed to help integrate your visualizations with your data. Neon itself does not provide any user interface components. Instead, Neon shines under-the-hood by removing the pressure from developers to figure out *how* to make different components work together and allowing them to focus more on the fun stuff, like creating valuable data exploration applications and workflows.
 
 The Neon framework is built on two powerful APIs:
 
