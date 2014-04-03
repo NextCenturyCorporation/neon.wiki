@@ -8,18 +8,16 @@ Analysts have the difficult task of digesting large amounts of data from sources
 
 Ideally, this environment would allow analysts the freedom to bring in any tool and any data set they need. As data changes rapidly, this environment should allow analysts to quickly change views on their tools, in a coordinated effort, to show them the data they want, when and how they want it.
 
-## Neon Key Features ##
-**As a Neon user, can I query data from my No-SQL database? Yes!**
+## Neon ##
+![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
 
-**Will my widgets "talk" to each other inside NEON? Yes!**
+Neon is a software platform designed to help integrate your visualizations with your data. Neon itself does not provide any user interface components. Neon itself does not provide any user interface components. Instead, Neon shines under-the-hood by removing the pressure from developers to figure out *how* to make different components work together and allowing them to focus more on the fun stuff, like creating valuable data exploration applications and workflows.
 
 The Neon framework is built on two powerful APIs:
 
 **Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint.
 
-**Interaction API** – Provides a way for disparate widgets to communicate with other widgets inside the Neon framework. Using this API, Neon widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
-
-![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
+**Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
 
 ## What can NEON do? ##
 

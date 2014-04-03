@@ -1,9 +1,9 @@
 ## Purpose ##
-The following build instructions are designed to help you build the Neon application, packaged in a WAR file, directly from the source code. If you have already built NEON or have a copy of the **neon.war** file, see [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) for deployment instructions. 
+The following build instructions are designed to help you build the Neon application WAR file from the source code. If you built Neon or have a copy of the **neon.war** file, proceed to the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wikii/Deploying-Neon) for instructions on running Neon on a web server (e.g., Jetty or Tomcat). 
 <br>*Note: The following build instructions assume the developer is running on a Linux operating system.*
 
 ## External Dependencies ##
-You need to download and install the following dependencies to build and/or run NEON.
+You need to download and install the following dependencies to build and/or run Neon.
 
 **Java JDK**
 <br>Neon is a Java application and therefore requires Java JDK. Java version 7 or later is required.
@@ -87,9 +87,9 @@ After the external dependencies are installed and you've configured the **gradle
 
 This command compiles the source code, runs the unit tests, executes static code quality checks and builds the **neon.war** file. The WAR file is added to the **neon-server/build/libs** directory. 
 
-**Now you're ready to run Neon!**
+###Now you're ready to run Neon!###
 
-Proceed to the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) instructions.
+Proceed to the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) page for deployment instructions for [running Neon in a Jetty](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon#running-neon-in-jetty) container (best for development environments) or in a [Tomcat](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon#deploying-neon-to-tomcat) container (best for production environments).
 
 ### Alternative Build and Test Commands ###
 Additional Gradle commands are available to test the Neon source code. The following commands will execute acceptance, integration and performance tests, respectively. Neon developers have extensively tested the application, therefore executing these commands is necessary only when you are making changes to the source code. 
