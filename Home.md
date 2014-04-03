@@ -1,72 +1,43 @@
-*Note: Our documentation is a work in progress. We are also building some new visualization demos. Check back for updated documentation soon.*
+# Overview #
+> *Neon is an open-source framework used to develop custom data analysis applications. The Neon framework can incorporate variety of data analysis and visualization widgets in a common webtop environment to allow analysts to explore complex data sets.*
+  
+What does this mean? How can Neon help my organization and my data analysts? First, let’s start with the problem.
 
-# Overview  
-Neon is a technology-agnostic composition framework for data and visualizations in a common browser-based display and interaction environment. It facilitates the development of rich data exploration applications through domain-specific combinations of generic, reusable components.
-Neon consists of two components:
-* The Data Access API is a database-agnostic abstraction layer for executing queries using a SQL-like language. This allows developers to focus on developing their applications without getting bogged down by the database-specific constructs. Neon queries can be specified through a JavaScript library or RESTful endpoints, which provides maximum flexibility for developers.
-* The Interaction API provides a way for disparate components to communicate with each other about user actions so that developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
+## The Problem ##
+Analysts have the difficult task of digesting large amounts of data from sources around the world. They rely heavily on multiple data analysis and visualization widgets, often developed by different organizations. While there is no shortage of analysis widgets, there is, however, the lack of common webtop environments where disparate web tools work and communicate together.
 
-Learn more at http://neonframework.org
+Ideally, this environment would allow analysts the freedom to bring in any tool and any data set they need. As data changes rapidly, this environment should allow analysts to quickly change views on their tools, in a coordinated effort, to show them the data they want, when and how they want it.
 
-# Purpose
-This guide will take you through the process of setting up a Neon demonstration, allowing you to see an interactive demo of Neon.
+## Neon Key Features ##
+**As a Neon user, can I query data from my No-SQL database? Yes!**
 
-## External Dependencies
-### Java JDK
-http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-### Git
-Neon is hosted on github here: https://github.com/NextCenturyCorporation/neon
+**Will my widgets "talk" to each other inside NEON? Yes!**
 
-Instructions for installing git can be found at the following link: http://git-scm.com/book/en/Getting-Started-Installing-Git.
-### Nodejs/Npm 
-Node.js and npm are used to build the javascript code
-Instructions for installing nodejs (version 0.10.17+ is required) can be found at the following link: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager.
+The Neon framework is built on two powerful APIs:
 
-Instructions for installing npm (version 1.3.10+ is required) can be found at the following link:
-https://github.com/isaacs/npm.
+**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint.
 
-### Gradle 
-Neon uses gradle as its build system. Installing gradle is optional, as the gradle wrapper can be used instead. If you would like to install gradle, it can be downloaded at the following link: http://www.gradle.org/downloads. 
-### Mongo
-Mongo is one of the database systems that Neon supports. Mongo (version 2.4+ is required) can be downloaded at the following link: http://www.mongodb.org/downloads.
+**Interaction API** – Provides a way for disparate widgets to communicate with other widgets inside the Neon framework. Using this API, Neon widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
 
-## Initial Setup
-### Gradle Properties 
-In your Neon project directory, create a gradle.properties file with the following lines:
+![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
 
->org.gradle.jvmargs=-Xmx1024m -XX:MaxPermSize=256m 
+## What can NEON do? ##
 
->org.gradle.daemon=true 
+Neon's best features are its ability to create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. These features are best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Check back soon when we've updated the Neon repository to include descriptions of these widgets.
 
->NEON_SERVER=&lt;path to tomcat installation&gt;
+#Getting Started with NEON#
+If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
 
-### Sample Data Set
-We have provided a small sample data set that can be used to show visualization applications working with Neon. In order to import this data, run the following command:  
-> mongoimport --db mydb --collection sample --file &lt;path to sampleData.json&gt;
+##Documentation##
 
-sampleData.json is located in the root level of the neon project.
+[Build Instructions](https://github.com/NextCenturyCorporation/neon/wiki/Build-Instructions) - Includes instructions for building the Neon WAR file from source code and lists Neon's external dependencies.
 
-### Running the demo
-The demo can be run from the neon source code by running
-> gradle jettyRun
+[Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) - Includes instructions for deploying the Neon application to a web server.
 
-Navigate to http://localhost:8080/neon/examples. This will show you a list of the example applications. Click on any of them and you should see data appear. These are not visualization examples but illustrate the usage of the API.
+[Neon Configuration](https://github.com/NextCenturyCorporation/neon/wiki/Configuration) - Deployment specific configurations including instructions for adding widgets to the Neon framework.
 
-## Using Configuration Bundles 
-Configuration bundles are a convenient feature of Neon that help users to save time by automatically configuring the options for each widget when a new database and table are selected. When neon starts up, it looks for a file named Metadata.groovy on its classpath. For instance, tt can be dropped into <Tomcat Installation>/lib. They are not used in this demo but are available for your applications.
+Visit the [Neon Framework Website](http://neonframework.org/)
 
-Metadata files can be generated automatically from mongo databases or manually created. The top level neon directory contains a [Metadata.groovy.sample](https://github.com/NextCenturyCorporation/neon/blob/master/Metadata.groovy.sample) file to use as a template.
+For support or other questions, email the Neon team: **neon-support@nextcentury.com**
 
-The metadata file has 3 sections:
-
-* init - The "init" section contains any data that widgets use as part of their startup.
-* columns -  The "columns" section contains any information identifying the data type of a particular column in a database/table pair
-* widgets - The "widgets" section defines mappings for a particular dataset and specifies which HTML elements will default to which values
-
-More details are provided in the [Metadata.groovy.sample](https://github.com/NextCenturyCorporation/neon/blob/master/Metadata.groovy.sample)
-
-### columns metadata generation
-
-The "columns" section of the metadata can be automatically generated for a mongo database/table by running the following command:
-
->gradlew generateMongoDatabaseMetadata -PmetadataDatabase=&lt;database&gt; -PmetadataTable=&lt;table&gt; -PmetadataOutputFile=&lt;output-file&gt; -PmetadataHost=&lt;mongo-host&gt; -PmetadataPort=&lt;mongo-port&gt;
+Copyright 2014 [Next Century Corporation](http://www.nextcentury.com/)
