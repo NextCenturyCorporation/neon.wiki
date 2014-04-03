@@ -14,7 +14,7 @@ You need to download and install the following dependencies to build and/or run 
 <br>Download [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git)
 
 **Gradle**
-<br>Neon uses Gradle as its build system. We recommend that you used the Gradle wrapper to build Neon. You do not have to download Gradle to build Neon using the Gradle wrapper. Instructions for building Neon using the Gradle wrapper are found in section [Build Instructions](https://github.com/NextCenturyCorporation/neon/wiki/Build-Instructions).
+<br>Neon uses Gradle as its build system. We recommend that you used the Gradle wrapper to build Neon. You do not have to download Gradle to build Neon using the Gradle wrapper. Instructions for building Neon using the Gradle wrapper are found in the [Building Neon](https://github.com/NextCenturyCorporation/neon/wiki/Build-Instructions#building-neon) section.
 
 **Node.js/npm**
 <br> Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to download the latest version ([http://nodejs.org/download/](http://nodejs.org/download/)) and then run the following commands:
