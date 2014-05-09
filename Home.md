@@ -19,11 +19,11 @@ The Neon framework is built on two powerful APIs:
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
 
-## What can NEON do? ##
+## What can Neon do? ##
 
 Neon's best features are its ability to create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. These features are best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Check back soon when we've updated the Neon repository to include descriptions of these widgets.
 
-#Getting Started with NEON#
+#Getting Started with Neon#
 If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
 
 ##Documentation##
