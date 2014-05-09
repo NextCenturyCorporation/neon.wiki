@@ -1,4 +1,4 @@
-The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to run Neon in a Tomcat server. Additional instructions are included for running Neon inside of an embedded Jetty server, which is ideal for development environments.
+The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to run Neon in a Tomcat server. Additional instructions are included for running Neon inside of an embedded Jetty server, which is ideal for development environments. Note that Neon is configured by default to use CORS (Cross-Origin Resource Sharing) to allow easy communication with servers running on other ports/hosts.
 
 ##Deploying Neon to Tomcat##
 Use the following steps to deploy Neon to a Tomcat server.
