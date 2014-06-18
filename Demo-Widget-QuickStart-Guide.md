@@ -4,7 +4,7 @@ Neon is a framework and provides middleware services to widget developers.  As a
 
 # Pre-Requisites
 
-To go through this demo on your system, you need to have: 
+To view the Demo, you will need to connect to an instance of Neon and the demo widgets running on a system.  We hope to set up a demonstration system.  In the meantime, to run the demo on your own system, you need to have: 
 * downloaded Neon 
 * installed mongodb and started it 
 * have loaded the earthquake data (under neon/examples/angular-demo/data) into Mongo
