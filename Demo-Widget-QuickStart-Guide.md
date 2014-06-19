@@ -64,4 +64,29 @@ In addition to the Demo Widgets, the demo application allows the user to view th
 
 ![Raw Data](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_7_viewData.png)
 
-The Demo Widgets provide a way to select data geographically and temporally, but it would be nice to add arbitrary Filters in a SQL-like way.  To do so, click on the Create Filter button.  When we were looking at the raw data, there was a 'type' field, which had 'earthquake' (which seems natural enough) but also has 'quarry'.   
+The Demo Widgets provide a way to select data geographically and temporally, but it would be nice to add arbitrary Filters in a SQL-like way.  When we were looking at the raw data, there was a 'type' field, which had 'earthquake' (which seems natural enough) but also has 'quarry'.   Let's look at that data and see what we can learn about it.  Click on the Create Filter button;  in the left box, select 'type' from the dropdown.  The dropdown has all the columns that were in the raw data.  Leave the middle box as it is, which is '=';  in the right box, type in 'quarry', without the quote marks.  Finally, click on the 'Add Filter' button.  The data in all the widgets will update, applying the Filter to them.  
+
+![Quarry Data Filter](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_8_queryFilterQuarry.png)
+
+# Analysing Data
+
+The result of applying the quarry filter is that almost all the data is filtered out, except for some events in the Pacific Northwest of the United States and near Vancouver in Canada.  We can zoom into that region. 
+
+![Quarry Data Filter Result](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_9_afterQueryFilter.png)
+
+Since I'm likely to visit California, I'd like to know about quarry events there.  Apply a geographic filter to the events, only selecting California.  First, it's clear there are relatively few events.  Second, if the Line/Bar chart is set to show magnitude, you can see that they are (comparatively) small events.  Third, quarry events only happen during weekdays, which is nice.  Note that the dataset is worldwide, so the time is in UTC, so you would need to adjust for local time.  
+
+![Quarry Data Filter Result California](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_10_quarryInCalifornia.png)
+
+The map widget can show data in point format as well as a heatmap.  Click the Gear on the map widget and change the 'Map Layer' setting from Heatmap (in the form of a cloudy object) to Point (in the form of a marker).  We can also set what determines the size and color of the point.  Here, I've set it so that it shows the size based on 'mag' (magnitude) and the color by 'magType' (how the magnitude was measured).
+
+
+![Quarry Data Filter Result California](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_11_quarryMapWithPoints.png)
+
+# Conclusion
+
+The Demo Widgets are not really intended to be an end-user application.  They exist to show off what Neon provides.  The individual widgets do not know about each other;  they are independent visual representations of the data.  What Neon does is provide a common Data access API so they can all get the data the same way, and an Interaction API so that they can set and respond to Filters.  What this means to you is that **you** can create a widget and add it without need to understand the internals of the other widgets or what they are doing.  You just use the Data API, respond to data change events, and send out data change events, and Neon tracks the data to keep all the widgets in sync.  
+
+
+
+
