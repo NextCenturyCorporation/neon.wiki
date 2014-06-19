@@ -40,7 +40,7 @@ Here, we use the Timeline widget to look at a particular time range.  Left-click
 
 ![The Timeline Widget](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_4_timeRangeLowEurope.png)
 
-Try clicking in the middle of the selected time range and dragging it left and right. The other widgets will update appropriately.  
+Try clicking in the middle of the selected time range and dragging it left and right. The other widgets will update appropriately.  Note that earthquakes seem pretty well distributed over days of the week and hour of the day.  Many data sets will show definite daily and hourly patterns, but it's reasonable that earthquakes don't depend on the time of day!  
 
 # Changing the Line/Bar Graph
 
@@ -48,4 +48,20 @@ The Line/Bar Graph widget can be used to plot most of the types of data in the d
 
 ![The Line and Bar Widget](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_3_selectbar_net.png)
 
+# Zoom, Pan, and Filter in the Map Widget
 
+The map widget can be zoomed in and out using either the mouse scroll wheel or the + and - buttons.  You can pan by left-clicking and dragging.  Try zooming into the Mediterranean, since that is a nice place to vacation, but you might be worried about earthquakes after noticing that they have them there. 
+
+![The Map Widget](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_5_zoomEurope.png)
+
+Now, add a Filter to the map widget by holding down the shift button and left-clicking and dragging.  Rather than the standard pan behaviour, using the shift button results in selecting a  region and creating a  geographic Filter.  The other widgets will update and only show data corresponding to that Filter.  One of the questions we might have is:  just how strong are those earthquakes in that place I want to visit???  To determine that, we can plot them in the Bar chart, by selecting the Gear in the Line/Bar widget, and changing the X axis to 'mag' (short for magnitude).
+
+![Viewing Mag for European Earthquakes](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_6_greeceTurkeyMagSelection.png)
+
+# Manual Viewing and Filtering
+
+In addition to the Demo Widgets, the demo application allows the user to view the raw data and filter it using forms.  To view the raw data, click the View Data button at the top of the screen.  You can sort the data using any of the columns and change the number of events shown.  Click the View Data button a second time to hide it. 
+
+![Raw Data](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_7_viewData.png)
+
+The Demo Widgets provide a way to select data geographically and temporally, but it would be nice to add arbitrary Filters in a SQL-like way.  To do so, click on the Create Filter button.  When we were looking at the raw data, there was a 'type' field, which had 'earthquake' (which seems natural enough) but also has 'quarry'.   
