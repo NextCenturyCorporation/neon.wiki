@@ -1,6 +1,6 @@
 # Overview #
 > *Neon is an open-source framework used to develop custom data analysis applications. The Neon framework can incorporate variety of data analysis and visualization widgets in a common webtop environment to allow analysts to explore complex data sets.*
-  
+
 What does this mean? How can Neon help my organization and my data analysts? First, let’s start with the problem.
 
 ## The Problem ##
@@ -21,7 +21,7 @@ The Neon framework is built on two powerful APIs:
 
 ## What can Neon do? ##
 
-Neon's best features are its ability to create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. These features are best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Check back soon when we've updated the Neon repository to include descriptions of these widgets.
+Neon's best feature is its ability to facilitate the creation of useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for how to [deploy Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) and how to [use the example app](https://github.com/NextCenturyCorporation/neon/wiki/Neon-example)
 
 #Getting Started with Neon#
 If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
