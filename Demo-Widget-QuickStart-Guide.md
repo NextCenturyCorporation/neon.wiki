@@ -26,7 +26,12 @@ Click on the 'Choose Dataset' button on the upper left.  Select 'Earthquake' fro
 
 The demo application comes with 5 widgets.  They are:
 
-1. The timeline widget:  This provides a histogram of events over the entire range of the data.  The widget can be used to select particular time periods of interest.
+1. The Timeline widget:  This provides a histogram of events over the entire range of the data.  The widget can be used to select particular time periods of interest.
 1. The Line/Bar graph widget:  Data can be plotted in either line (XY scatterplot) or bar chart form.  As discussed below, you can select what parts of the data that you want to show in this widget.
+1. The Tag Cloud widget:  Unfortunately, this dataset does not have any data that is appropriate for this widget, so it is empty.  If any of the data columns had data containing 'tags' or other groups of information, the widget would show them, changing the size according to tag frequency.
+1. The Map widget:  Data on the map is shown either in heatmap (default) or point format.  When there are more than several hundred data points, the heat map shows the data better
+1. The Circular Heat widget:  The circular heat chart accumulates the data as a function of what day of the week and what hour of the data the events occurred in.  
+
+![The Demo Widgets](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_2_earthquakeLoaded.png)
 
 
