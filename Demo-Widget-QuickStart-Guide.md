@@ -18,7 +18,7 @@ Assuming that you are running on your local system using Jetty, then the URL wou
 
 When you connect to the Demo Widgets application, you will be presented with a screen with 5 widgets on it.  There will not do anything without a dataset, so the first step is to select the dataset.
 
-![](Initial Demo Widgets screen)
+![Initial Demo Widgets screen](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_1_initscreen.png)
 
 
 
