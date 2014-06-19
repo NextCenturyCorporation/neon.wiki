@@ -6,13 +6,13 @@ Additional instructions are included for running Neon inside of an embedded Jett
     to allow easy communication with servers running on other ports/hosts.
 
 ##Vagrant and Puppet##
-A CentOS sever running the Neon *war* within Tomcat7 can easily be created using [Vagrant](http://vagrantup.com) with the *VagrantFile* included in the [Neon repository]()
+A CentOS sever running the Neon *war* within Tomcat7 can easily be created using [Vagrant][2] with the *VagrantFile* included in the [Neon repository]()
 
 ##Deploying Neon to Tomcat##
 ###Download and Deploy###
  * The latest Neon *war* file can be conveniently downloaded at [neonframework.org][1]. 
  * Once downloaded, the *war* can be copied to the Tomcat webapps folder to deploy.
-   * For Help deploying a *war* file to a Tomcat server, refer to the [Tomcat webapp how-to guide][2].
+   * For Help deploying a *war* file to a Tomcat server, refer to the [Tomcat webapp how-to guide][3].
 
 ###Build and Deploy###
 Use the following steps to deploy Neon to a Tomcat server.
@@ -21,7 +21,7 @@ Use the following steps to deploy Neon to a Tomcat server.
 
 > Note: We also assume that you have completed the steps found in Neon's [[Initial Setup|Build-Instructions#initial-setup]], which provides instructions for creating and configuring the **gradle.properties** file.
 
-1. In the **gradle.properties** file, set the **NEON_SERVER** property to the location of the Tomcat server. See the [gradle.properties.sample][3] for an example.
+1. In the **gradle.properties** file, set the **NEON_SERVER** property to the location of the Tomcat server. See the [gradle.properties.sample][4] for an example.
 1. Then, open a terminal and run the following command:
 
         gradlew deployToTomcat
@@ -41,5 +41,6 @@ Neon will be available at **http://localhost:8080/neon/js/neon.js** and the exam
 When running Neon using Jetty, the Jetty server does not need to be restarted when source code changes are made. However, when you modify groovy code, you will need to recompile the code with the command, `groovy compileGroovy`, for Jetty to reload the changes.
 
 [1]: http://neonframework.org/versions/latest
-[2]: http://tomcat.apache.org/tomcat-7.0-doc/deployer-howto.html
-[3]: https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample
+[2]: http://vagrantup.com
+[3]: http://tomcat.apache.org/tomcat-7.0-doc/deployer-howto.html
+[4]: https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample
