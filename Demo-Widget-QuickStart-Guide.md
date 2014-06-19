@@ -20,5 +20,13 @@ When you connect to the Demo Widgets application, you will be presented with a s
 
 ![Initial Demo Widgets screen](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_1_initscreen.png)
 
+Click on the 'Choose Dataset' button on the upper left.  Select 'Earthquake' from the menu.  The other two datasets are not delivered with Neon Demo Widgets.  If you are interested in the dataset, you can learn more about it from http://earthquake.usgs.gov/earthquakes/feed/v1.0/csv.php.  The USGS web page will tell you what all the columns mean and allow you to download other datasets.
+
+# Demo Widgets
+
+The demo application comes with 5 widgets.  They are:
+
+1. The timeline widget:  This provides a histogram of events over the entire range of the data.  The widget can be used to select particular time periods of interest.
+1. The Line/Bar graph widget:  Data can be plotted in either line (XY scatterplot) or bar chart form.  As discussed below, you can select what parts of the data that you want to show in this widget.
 
 
