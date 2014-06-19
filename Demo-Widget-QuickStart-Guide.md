@@ -12,10 +12,13 @@ To view the Demo, you will need to connect to an instance of Neon and the demo w
 
 # Connecting to the Neon Demo 
 
-Assuming that you are running on your local system using Jetty, then the URL would be:  http://localhost:8080/neon/examples/angular-demo/app/
+Assuming that you are running on your local system using Jetty, then the URL would be:  http://localhost:8080/neon/examples/angular-demo/app/  .  If you are using a non-local server, then change localhost to the machine name.  
 
 # Initial Screen
 
+When you connect to the Demo Widgets application, you will be presented with a screen with 5 widgets on it.  There will not do anything without a dataset, so the first step is to select the dataset.
+
+![](Initial Demo Widgets screen)
 
 
 
