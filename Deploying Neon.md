@@ -1,4 +1,4 @@
-The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to download the war file from [neonframework.org](http://neonframework.org/versions/latest) and run Neon in a Tomcat server. to Build the war, please refer to the [[Build Instructions]] page.
+The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to download the war file from [neonframework.org](http://neonframework.org/versions/latest) and run Neon in a Tomcat server. Alternatively, one can [[build and deploy|Deploying Neon#Build and Deploy]] the war to a local Tomcat server.
 
 Additional instructions are included for running Neon inside of an embedded Jetty server, which is ideal for development environments. 
 
@@ -6,6 +6,8 @@ Additional instructions are included for running Neon inside of an embedded Jett
     to allow easy communication with servers running on other ports/hosts.
 
 ##Deploying Neon to Tomcat##
+###Download and Deploy###
+###Build and Deploy###
 Use the following steps to deploy Neon to a Tomcat server.
  
 > Note: These instructions assume that your system has Tomcat installed. If you do not have Tomcat installed, read the "Tomcat" section under Neon's [External Dependencies](https://github.com/NextCenturyCorporation/neon/wiki/Build-Instructions#external-dependencies) in the Build Instructions.
