@@ -1,13 +1,14 @@
 ## Purpose ##
-The following build instructions are designed to help you build the Neon application WAR file from the source code. If you built Neon or have a copy of the **neon.war** file, proceed to the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) for instructions on running Neon in a web server (e.g., Jetty or Tomcat). 
-<br>*Note: The following build instructions assume the developer is running on a Linux operating system.*
+The following build instructions are designed to help you build the Neon application WAR file from the source code. If you have already built Neon or have downloaded a copy of the **neon.war** file from [the Neon site][1], proceed to the [[Deploying Neon]] for instructions on running Neon in a web server (e.g., Jetty or Tomcat). 
+
+    Note: The following build instructions assume the developer is running on a Linux operating system.
 
 ## External Dependencies ##
 You need to download and install the following dependencies to build and/or run Neon.
 
 **Java JDK**
-<br>Neon is a Java application and therefore requires Java JDK. Java version 7 or later is required.
-<br>Download [Java JDK 7](http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html)
+<br>Neon is a Java application and therefore requires Java JDK. Java version 7 is required.
+<br>Download [Java JDK 7][2]
 
 **Git**
 <br>The Neon source code is hosted on GitHub. To build Neon, clone the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) by first downloading Git and following the instruction for [cloning an existing repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository). 
@@ -102,3 +103,6 @@ Additional Gradle commands are available to test the Neon source code. The follo
 	- `gradlew integrationTest` - Runs integration tests against the existing data sources. (Requires Mongo and Shark)  
 
 	- `gradlew gatling` - Runs multi-user concurrency tests. (Requires Mongo and Shark) 
+
+[1]: http://neonframework.org
+[2]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
