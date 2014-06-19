@@ -24,7 +24,7 @@ The Neon framework is built on two powerful APIs:
 Neon's best feature is its ability to facilitate the creation of useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for [[deploying Neon|Deploying Neon]] and [[using the example app|Demo-Widget-QuickStart-Guide]].
 
 #Getting Started with Neon#
-If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
+If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository][1] and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
 
 ##Documentation##
 
@@ -34,8 +34,12 @@ If you are a developer looking to get started with Neon, the best place to begin
 
 [[Neon Configuration|Configuration]] - Deployment specific configurations including instructions for adding widgets to the Neon framework.
 
-Visit the [Neon Framework Website](http://neonframework.org/)
+Visit the [Neon Framework Website][2]
 
 For support or other questions, email the Neon team: **neon-support@nextcentury.com**
 
-Copyright 2014 [Next Century Corporation](http://www.nextcentury.com/)
+Copyright 2014 [Next Century Corporation][3]
+
+[1]: https://github.com/NextCenturyCorporation/neon.git
+[2]: http://neonframework.org/
+[3]: http://www.nextcentury.com/
