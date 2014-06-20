@@ -6,19 +6,19 @@ The following build instructions are designed to help you build the Neon applica
 ## External Dependencies ##
 You need to download and install the following dependencies to build and/or run Neon.
 
-**Java JDK**
-<br>Neon is a Java application and therefore requires Java JDK. Java version 7 is required.
-<br>Download [Java JDK 7][2]
+#### Java JDK ####
+Neon is a Java application and therefore requires Java JDK. Java version 7 is required.
+ * Download [Java JDK 7][2]
 
-**Git**
-<br>The Neon source code is hosted on GitHub. To build Neon, clone the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) by first downloading Git and following the instruction for [cloning an existing repository][3]. 
-<br>Download [Git][4]
+#### Git ####
+The Neon source code is hosted on GitHub. In order to download the code from the [Neon repository][3], download Git and following the instruction for [cloning an existing repository][4]. 
+ * Download [Git][5]
 
-**Gradle**
-<br>Neon uses Gradle as its build system. We recommend that you use the Gradle wrapper to build Neon. You do not have to download Gradle to build Neon using the Gradle wrapper. Instructions for building Neon using the Gradle wrapper are found in the [[Building Neon|Build Instructions#building-neon]] section.
+#### Gradle ####
+Neon uses Gradle as its build system. We recommend that you use the Gradle wrapper when building Neon so you do not have to download and install Gradle yourself. Instructions for building Neon using the Gradle wrapper are found in the [[Building Neon|Build Instructions#building-neon]] section.
 
-**Node.js/npm**
-<br> Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to [download the latest version][5] and then run the following commands:
+#### Node.js/npm ####
+Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to [download the latest version][6] and then run the following commands:
 <br> 
 
          cd /usr/local
@@ -26,15 +26,15 @@ You need to download and install the following dependencies to build and/or run 
 
 You may need to run as sudo if you do not have permission to write to directories in **/usr/local**.
 
-Alternatively, you can install Node.js from the package manager as described on the [Node.js wiki][6] and install npm by running
+Alternatively, you can install Node.js from the package manager as described on the [Node.js wiki][7] and install npm by running
 <br>
 
         curl https://www.npmjs.org/install.sh | sudo sh
 
 
-**Mongo Database**
-<br>Neon supports Mongo and Shark database systems. We recommend first time users download Mongo and configure Neon to use this database. Mongo provides excellent documentation for its product including installation instructions in the [Mongo DB manual][7].
-<br>Download [Mongo][8] (version 2.4 or later)
+#### Mongo Database ####
+Neon supports Mongo and Shark database systems. We recommend first time users download Mongo and configure Neon to use this database. Mongo provides excellent documentation for its product including installation instructions in the [Mongo DB manual][8].
+ * Download [Mongo][9] (version 2.4 or later)
 
 **Shark Database \(optional)**
 <br>Neon also supports Shark database systems. Installation instructions for the Shark database are found [here](https://github.com/amplab/shark/wiki).
@@ -106,9 +106,10 @@ Additional Gradle commands are available to test the Neon source code. The follo
 
 [1]: http://neonframework.org
 [2]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
-[3]: http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository
-[4]: http://git-scm.com/book/en/Getting-Started-Installing-Git
-[5]: http://nodejs.org/download/
-[6]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
-[7]: http://docs.mongodb.org/manual/
-[8]: http://www.mongodb.org/downloads
+[3]: https://github.com/NextCenturyCorporation/neon.git
+[4]: http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository
+[5]: http://git-scm.com/book/en/Getting-Started-Installing-Git
+[6]: http://nodejs.org/download/
+[7]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+[8]: http://docs.mongodb.org/manual/
+[9]: http://www.mongodb.org/downloads
