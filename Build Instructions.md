@@ -1,7 +1,7 @@
 ## Purpose ##
 The following build instructions are designed to help you build the Neon application WAR file from the source code. If you have already built Neon or have downloaded a copy of the **neon.war** file from [the Neon site][1], proceed to the [[Deploying Neon]] for instructions on running Neon in a web server (e.g., Jetty or Tomcat). 
 
-    The following build instructions assume the developer is running on a Linux operating system.
+    The build instructions assume the developer is running on a Linux operating system.
 
 ## External Dependencies ##
 You need to download and install the following dependencies to build and/or run Neon.
