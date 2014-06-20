@@ -11,14 +11,14 @@ You need to download and install the following dependencies to build and/or run 
 <br>Download [Java JDK 7][2]
 
 **Git**
-<br>The Neon source code is hosted on GitHub. To build Neon, clone the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) by first downloading Git and following the instruction for [cloning an existing repository](http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository). 
-<br>Download [Git](http://git-scm.com/book/en/Getting-Started-Installing-Git)
+<br>The Neon source code is hosted on GitHub. To build Neon, clone the [Neon repository](https://github.com/NextCenturyCorporation/neon.git) by first downloading Git and following the instruction for [cloning an existing repository][3]. 
+<br>Download [Git][4]
 
 **Gradle**
-<br>Neon uses Gradle as its build system. We recommend that you used the Gradle wrapper to build Neon. You do not have to download Gradle to build Neon using the Gradle wrapper. Instructions for building Neon using the Gradle wrapper are found in the [Building Neon](https://github.com/NextCenturyCorporation/neon/wiki/Build-Instructions#building-neon) section.
+<br>Neon uses Gradle as its build system. We recommend that you use the Gradle wrapper to build Neon. You do not have to download Gradle to build Neon using the Gradle wrapper. Instructions for building Neon using the Gradle wrapper are found in the [[Building Neon|Build Instructions#building-neon]] section.
 
 **Node.js/npm**
-<br> Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to download the latest version ([http://nodejs.org/download/](http://nodejs.org/download/)) and then run the following commands:
+<br> Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to [download the latest version][5] and then run the following commands:
 <br> 
 
          cd /usr/local
@@ -26,15 +26,15 @@ You need to download and install the following dependencies to build and/or run 
 
 You may need to run as sudo if you do not have permission to write to directories in **/usr/local**.
 
-Alternatively, you can install Node.js from the package manager as described [here](https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager) and install npm by running
+Alternatively, you can install Node.js from the package manager as described on the [Node.js wiki][6] and install npm by running
 <br>
 
         curl https://www.npmjs.org/install.sh | sudo sh
 
 
 **Mongo Database**
-<br>Neon supports Mongo and Shark database systems. We recommend first time users download Mongo and configure Neon to use this database. Mongo provides excellent documentation for its product including installation instructions ([Mongo DB manual](http://docs.mongodb.org/manual/)).
-<br>Download [Mongo](http://www.mongodb.org/downloads) (version 2.4 or later)
+<br>Neon supports Mongo and Shark database systems. We recommend first time users download Mongo and configure Neon to use this database. Mongo provides excellent documentation for its product including installation instructions in the [Mongo DB manual][7].
+<br>Download [Mongo][8] (version 2.4 or later)
 
 **Shark Database \(optional)**
 <br>Neon also supports Shark database systems. Installation instructions for the Shark database are found [here](https://github.com/amplab/shark/wiki).
@@ -106,3 +106,9 @@ Additional Gradle commands are available to test the Neon source code. The follo
 
 [1]: http://neonframework.org
 [2]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
+[3]: http://git-scm.com/book/en/Git-Basics-Getting-a-Git-Repository
+[4]: http://git-scm.com/book/en/Getting-Started-Installing-Git
+[5]: http://nodejs.org/download/
+[6]: https://github.com/joyent/node/wiki/Installing-Node.js-via-package-manager
+[7]: http://docs.mongodb.org/manual/
+[8]: http://www.mongodb.org/downloads
