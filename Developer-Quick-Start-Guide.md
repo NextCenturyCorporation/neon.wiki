@@ -18,7 +18,7 @@ database.
   [data]: https://github.com/NextCenturyCorporation/neon/blob/master/examples/angular-demo/data/README.md
 
 # Hello, Neon
-To start with, create a minimal Neon web page:
+To start with, create a minimal Neon web page as below.  Create a directory called quickstart under examples.  In that directory, create a file called index.html and copy the following into it:
 
 ```html
 <html>
@@ -47,7 +47,7 @@ To start with, create a minimal Neon web page:
 
 This page connects to the Neon server at http://localhost:8080/neon (which is where the
 `gradle jettyRun` server appears by default), and executes a query against the example data
-collection. The result should look like
+collection.  Navigate to the page http://localhost:8080/neon/examples/quickstart/.  The result should look like
 
     Query Results:
     
