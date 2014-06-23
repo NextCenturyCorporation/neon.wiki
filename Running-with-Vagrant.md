@@ -24,4 +24,3 @@ Vagrant will execute several commands, including the execution of a **puppet** c
 
 [1]: http://www.vagrantup.com/downloads.html
 [2]: https://www.virtualbox.org/wiki/Downloads
-[3]:
