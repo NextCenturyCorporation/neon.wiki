@@ -10,7 +10,7 @@ To view the Demo, you will need to connect to an instance of Neon and the demo w
 * have loaded the earthquake data (under neon/examples/angular-demo/data) into Mongo
 * started the Neon server, either through the vagrant file, dropping the war into Tomcat, or starting it using the command line with jettyRun
 
-Alternatively, refer to [[Running with Vagrant]] to quickly start and configure a virtual machine running the neon server on VirtualBox or an OpenStack server.
+Alternatively, refer to [[Running with Vagrant]] to quickly start and configure a virtual machine running the neon server on VirtualBox or an OpenStack instance.
 
 # Connecting to the Neon Demo 
 
