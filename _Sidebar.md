@@ -5,7 +5,6 @@
 [[Build Instructions]]
 
 [[Deploying Neon]]
- * [[Configuration]]
  * [[Running with Vagrant]]
  * [[Configuring with Puppet]]
 
