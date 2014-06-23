@@ -32,6 +32,8 @@ If you are a developer looking to get started with Neon, the best place to begin
 
 [[Deploying Neon]] - Includes instructions for deploying the Neon application to a web server.
 
+[[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
+
 [[Neon Configuration|Configuration]] - Deployment specific configurations including instructions for adding widgets to the Neon framework.
 
 Visit the [Neon Framework Website][2]
