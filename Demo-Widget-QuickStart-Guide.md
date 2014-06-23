@@ -10,6 +10,8 @@ To view the Demo, you will need to connect to an instance of Neon and the demo w
 * have loaded the earthquake data (under neon/examples/angular-demo/data) into Mongo
 * started the Neon server, either through the vagrant file, dropping the war into Tomcat, or starting it using the command line with jettyRun
 
+Alternatively, refer to [[Running with Vagrant]] to quickly start and configure a virtual machine running the neon server on VirtualBox or an OpenStack server.
+
 # Connecting to the Neon Demo 
 
 Assuming that you are running on your local system using Jetty, then the URL would be:  http://localhost:8080/neon/examples/angular-demo/app/  .  If you are using a non-local server, then change localhost to the machine name.  
