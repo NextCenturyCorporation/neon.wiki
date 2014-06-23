@@ -1,3 +1,3 @@
-###Vagrant###
+##Vagrant##
 
 ###Puppet###
