@@ -2,7 +2,7 @@
 
 Neon is a framework and provides middleware services to widget developers.  As a way to demonstrate Neon, a number of widgets are provided, along with a dataset that the widgets can operate on.  
 
-# Pre-Requisites
+# Prerequisites
 
 To view the Demo, you will need to connect to an instance of Neon and the demo widgets running on a system.  We hope to set up a demonstration system.  In the meantime, to run the demo on your own system, you need to have: 
 * downloaded Neon 
