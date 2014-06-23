@@ -9,6 +9,6 @@
 ###Running Puppet Manually###
 Puppet is automatically executed when using Vagrant. To manually execute Puppet on your server, execute the command `puppet apply default.pp` ([default.pp download][3]).
 
-[1]: https://github.com/NextCenturyCorporation/neon/blob/master/puppet/yum/jpackage.repo
-[2]: https://github.com/NextCenturyCorporation/neon/blob/master/puppet/yum/mongodb.repo
-[3]: https://github.com/NextCenturyCorporation/neon/blob/master/puppet/default.pp
+[1]: https://github.com/NextCenturyCorporation/neon/raw/master/puppet/yum/jpackage.repo
+[2]: https://github.com/NextCenturyCorporation/neon/raw/master/puppet/yum/mongodb.repo
+[3]: https://github.com/NextCenturyCorporation/neon/raw/master/puppet/default.pp
