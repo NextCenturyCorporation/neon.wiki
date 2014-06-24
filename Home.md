@@ -15,9 +15,9 @@ Neon is a software platform designed to help integrate your visualizations with 
 
 The Neon framework is built on two powerful APIs:
 
-**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint.
+**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB](http://www.mongodb.org/) and [Shark](http://shark.cs.berkeley.edu/) are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes](http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html) for more information about data access in Neon.
 
-**Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other.
+**Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes](http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html) for more information about inter-widget communication.
 
 ## What can Neon do? ##
 
