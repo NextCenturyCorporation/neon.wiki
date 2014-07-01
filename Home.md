@@ -1,5 +1,5 @@
 # Overview #
-> *Neon is an open-source framework used to develop custom data analysis applications. The Neon framework can incorporate variety of data analysis and visualization widgets in a common webtop environment to allow analysts to explore complex data sets.*
+> *Neon is an open-source framework used to develop custom data analysis applications. It is designed to help integrate your visualizations with your data. The Neon framework can incorporate a variety of data analysis and visualization widgets in a common webtop environment to allow analysts to explore complex data sets.*
 
 What does this mean? How can Neon help my organization and my data analysts? First, let’s start with the problem.
 
