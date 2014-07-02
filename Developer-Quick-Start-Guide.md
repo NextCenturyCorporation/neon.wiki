@@ -1,18 +1,16 @@
-This guide will walk you through creating a simple Neon application.
+####This guide will walk you through creating a simple Neon application.####
+
 --
 
 #What's Needed#
+####Language####
 Neon provides a JavaScript API, which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon. Using the JavaScript API is the easiest method of working with Neon, so that is the method this guide will cover.
 
+####External Dependencies####
 Additionally, there are several software dependencies needed in order to run the Neon Server. These dependencies can be found on [[the requirements page|Requirements]].
 
-# Starting the Neon server
-Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
-you can easily start the server with
-
-    gradlew jettyRun
-
-As described in the build instructions, the Neon server queries against a **MongoDB** or **Shark** server.
+####Database and Data####
+The Neon server queries against a **MongoDB** or **Shark** server.
 Because MongoDB is the easiest to install and start, this guide will assume that you are using a 
 MongoDB server. Switching between the database types is easy, so if you will eventually write 
 applications for use with Shark, then the material here will apply equally well. 
@@ -20,6 +18,12 @@ applications for use with Shark, then the material here will apply equally well.
 To load an example 
 data set into your MongoDB server, the instructions in [the examples README file][1] will create an *earthquakes* collection in the *test*
 database.
+
+# Starting the Neon server
+Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
+you can easily start the server with
+
+    gradlew jettyRun
 
 # Hello, Neon
 To start with, create a minimal Neon web page as below.  Create a directory called quickstart under examples.  In that directory, create a file called index.html and copy the following into it:
