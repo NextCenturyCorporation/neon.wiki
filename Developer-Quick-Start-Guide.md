@@ -54,7 +54,7 @@ To start with, create a minimal Neon web page as below.  Create a directory call
 ```
 
 This page connects to the Neon server at http://localhost:8080/neon (which is where the
-`gradle jettyRun` server appears by default), and executes a query against the example data
+`gradlew jettyRun` server appears by default), and executes a query against the example data
 collection.  Navigate to the page http://localhost:8080/neon/examples/quickstart/.  The result should look like
 
     Query Results:
