@@ -4,7 +4,7 @@ This guide will walk you through creating a simple Neon application.
 Before you can start, you'll need to [build Neon][build]. Then, from your Neon source directory, 
 you can easily start the server with
 
-    gradle jettyRun
+    gradlew jettyRun
 
 As described in the build instructions, the Neon server queries against a MongoDB or Shark server.
 Because MongoDB is the easiest to install and start, this guide will assume that you are using a 
