@@ -1,4 +1,7 @@
-    The build instructions assume the developer is running on a Linux operating system.
+## Languages ##
+Neon provides a Javascript API, which is the simplest way to connect your software to the Neon server. 
+
+Alternatively, Neon provides web endpoints, so you can execute queries with any languages capable of making HTTP GET and POST requests.
 
 ## External Dependencies ##
 You need to download and install the following dependencies to build and/or run Neon.
