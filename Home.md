@@ -4,9 +4,11 @@
 What does this mean? How can Neon help my organization and my data analysts? First, let’s start with the problem.
 
 ## The Problem ##
-Analysts have the difficult task of digesting large amounts of data from sources around the world. They rely heavily on multiple data analysis and visualization widgets, often developed by different organizations. While there is no shortage of analysis widgets, there is, however, the lack of common webtop environments where disparate web tools work and communicate together.
+Analysts have the difficult task of digesting large amounts of data from sources around the world. They rely heavily on multiple data analysis and visualization widgets, often developed by different organizations. While there is no shortage of analysis widgets, developers face the challange of creating common webtop environments where disparate web tools can work and communicate together.
 
-Ideally, this environment would allow analysts the freedom to bring in any tool and any data set they need. As data changes rapidly, this environment should allow analysts to quickly change views on their tools, in a coordinated effort, to show them the data they want, when and how they want it.
+Ideally, such environments would allow analysts the freedom to bring in any tool and any data set they need. As data changes rapidly, this environment should allow analysts to quickly change views on their tools, in a coordinated effort, to show them the data they want, when and how they want it.
+
+Neon provides a framework to support developers in the creation of such environments.
 
 ## Neon ##
 ![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
