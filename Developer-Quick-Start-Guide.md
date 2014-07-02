@@ -1,7 +1,13 @@
 This guide will walk you through creating a simple Neon application.
+--
+
+#What's Needed#
+Neon provides a JavaScript API, which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon.
+
+Additionally, there are several software dependencies needed in order to run the Neon Server. These dependencies can be found on [[the requirements page|Requirements]].
 
 # Start the Neon server
-Before you can start, you'll need to [build Neon][build]. Then, from your Neon source directory, 
+Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
 you can easily start the server with
 
     gradlew jettyRun
