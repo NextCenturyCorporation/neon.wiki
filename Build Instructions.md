@@ -15,7 +15,7 @@ The Neon source code is hosted on GitHub. In order to download the code from the
  * Download [Git][5]
 
 #### Gradle ####
-Neon uses Gradle as its build system. We recommend that you use the Gradle wrapper when building Neon so you do not have to download and install Gradle yourself. Instructions for building Neon using the Gradle wrapper are found in the [[Building Neon|Build Instructions#building-neon]] section.
+Neon uses Gradle as its build system. We recommend that you use the Gradle wrapper, ` gradlew ` when building and working with Neon to avoid version conflicts and so you do not have to download and install Gradle yourself. Instructions for building Neon using the Gradle wrapper are found in the [[Building Neon|Build Instructions#building-neon]] section.
 
 #### Node.js/npm ####
 Node.js and npm are used to build the Neon JavaScript code. The simplest way to install Node.js and npm is to [download the latest version][6] and then run the following commands:
