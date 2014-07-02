@@ -11,17 +11,17 @@ Ideally, this environment would allow analysts the freedom to bring in any tool 
 ## Neon ##
 ![Neon Framework Network Diagram](https://github.com/NextCenturyCorporation/neon/wiki/NEON Webtop Diagram-800pxW.png)
 
-Neon is a software platform designed to help integrate your visualizations with your data. Neon itself does not provide any user interface components. Instead, Neon shines under-the-hood by removing the pressure from developers to figure out *how* to make different components work together and allowing them to focus more on the fun stuff, like creating valuable data exploration applications and workflows.
+Neon is a software platform designed to help you, as a developer, to integrate your disparate visualization widgets with your data stores. Neon does not provide any user interface components. Instead, Neon shines under-the-hood by removing the pressure from developers to figure out how to make different components work together and allowing them to focus more on the fun stuff, like creating valuable data exploration applications and workflows.
 
 The Neon framework is built on two powerful APIs:
 
-**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB](http://www.mongodb.org/) and [Shark](http://shark.cs.berkeley.edu/) are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes](http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html) for more information about data access in Neon.
+**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB][4] and [Shark][7] are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes][6] for more information about data access in Neon.
 
-**Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes](http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html) for more information about inter-widget communication.
+**Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
 ## What can Neon do? ##
 
-Neon's best feature is its ability to facilitate the creation of useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for [[deploying Neon|Deploying Neon]] and [[using the example app|Demo-Widget-QuickStart-Guide]].
+Neon's best features are its ability to help developers create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for [[deploying Neon|Deploying Neon]] and [[using the example app|Demo-Widget-QuickStart-Guide]].
 
 #Getting Started with Neon#
 If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon repository][1] and then building the Neon framework. Follow the documentation to Build, Deploy and Configure Neon.
@@ -45,3 +45,7 @@ Copyright 2014 [Next Century Corporation][3]
 [1]: https://github.com/NextCenturyCorporation/neon.git
 [2]: http://neonframework.org/
 [3]: http://www.nextcentury.com/
+[4]: http://www.mongodb.org/
+[5]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
+[6]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html
+[7]: http://shark.cs.berkeley.edu/
