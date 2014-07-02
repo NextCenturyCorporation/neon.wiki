@@ -1,11 +1,11 @@
 ## Table of Contents <br>
 
-###[[Home]]
+[[Home]]
 --
-[[Build Instructions]]
-
-[[Deploying Neon]]
- * [[Running with Vagrant]]
- * [[Configuring with Puppet]]
-
-[Demo App Quickstart](https://github.com/NextCenturyCorporation/neon/wiki/Demo-Widget-QuickStart-Guide)
+* [[Developer Quick Start Guide]]
+* [[Requirements]]
+* [[Build Instructions]]
+* [[Deploying Neon]]
+  * [[Running with Vagrant]]
+  * [[Configuring with Puppet]]
+* [[Demo App Quickstart|Demo Widget QuickStart Guide]]
