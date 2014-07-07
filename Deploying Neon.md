@@ -24,7 +24,7 @@ Use the following steps to deploy Neon to a Tomcat server.
 1. In the **gradle.properties** file, set the **NEON_SERVER** property to the location of the Tomcat server. See the [gradle.properties.sample][4] for an example.
 1. Then, open a terminal and run the following command:
 
-        gradlew deployToTomcat
+        ./gradlew deployToTomcat
 
 1. If your Tomcat server is not running, start it by running the **bin/startup.sh** file.
 
@@ -34,7 +34,7 @@ The Neon library is now available at **http://\<tomcat-server>/neon/js/neon.js**
 
 You can also run the Neon framework directly from the source tree using an embedded Jetty server. The Jetty server is available through Gradle. Run Neon in Jetty by executing the following command:
 
-        gradlew jettyRun
+        ./gradlew jettyRun
 
 Neon will be available at **http://localhost:8080/neon/js/neon.js** and the examples are available at **http://localhost:8080/neon/examples**.
 
