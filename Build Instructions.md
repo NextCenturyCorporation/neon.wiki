@@ -24,7 +24,7 @@ Use the following steps to create and configure the **gradle.properties** file:
 
     and pass the additional Neon properties in using the `-P` flag (when running Gradle). For example:
 
-         gradlew jettyRun -Pmongo.hosts=localhost
+         ./gradlew jettyRun -Pmongo.hosts=localhost
 
 3. Customize the **gradle.properties** file with your system details. You may delete any properties you are not using. For example, delete the Tomcat deploy properties if you are not deploying to Tomcat. Configurable properties in the **gradle.properties** include:
 	
@@ -43,7 +43,7 @@ After the external dependencies are installed and you've configured the **gradle
 
 2. Execute the following command to build Neon:
    
-        gradlew build
+        ./gradlew build
 
 This command compiles the source code, runs the unit tests, executes static code quality checks and builds the **neon.war** file. The WAR file is added to the **neon-server/build/libs** directory. 
 
@@ -57,11 +57,11 @@ Additional Gradle commands are available to test the Neon source code. The follo
 1. Open a terminal and `cd` into the Neon project directory.
 2. Run the Gradle command to build Neon from source code and execute the following test:
 
-	- `gradlew acceptanceTest` - Runs end-to-end acceptance tests. (Requires Mongo) 
+	- `./gradlew acceptanceTest` - Runs end-to-end acceptance tests. (Requires Mongo) 
 
-	- `gradlew integrationTest` - Runs integration tests against the existing data sources. (Requires Mongo and Shark)  
+	- `./gradlew integrationTest` - Runs integration tests against the existing data sources. (Requires Mongo and Shark)  
 
-	- `gradlew gatling` - Runs multi-user concurrency tests. (Requires Mongo and Shark) 
+	- `./gradlew gatling` - Runs multi-user concurrency tests. (Requires Mongo and Shark) 
 
 [1]: http://neonframework.org
 [2]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
