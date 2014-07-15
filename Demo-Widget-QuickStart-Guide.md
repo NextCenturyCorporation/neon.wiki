@@ -52,9 +52,11 @@ The Line/Bar Graph widget can be used to plot most of the types of data in the d
 
 ![The Line and Bar Widget](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_linechartconfig.png)
 
-After you've selected your field combination and plotted multiple series on the line chart, you can mouse over to display tooltips showing the exact counts for each series per day.
+After you've selected your field combination and plotted multiple series on the line chart, you can mouse over to display tooltips showing the exact counts for each series per day. The line chart will display the 10 series with the highest total counts first, and then combine the rest into an "Other" category.
 
-![Line Chart Tooltip](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_linecharttooltip.png)
+If you want to de-clutter the line chart and only display the exact series you want, simply click on the legend icons to hide or show a particular series. The series will be hidden from the plot, allowing you to focus on only the data that matters to you.
+
+![Line Chart Features](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_linechartfeatures.png)
 
 # Zoom, Pan, and Filter in the Map Widget
 
