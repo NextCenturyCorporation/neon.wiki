@@ -1,6 +1,8 @@
 # Neon Demo Widgets
 
-Neon is a framework and provides middleware services to widget developers.  As a way to demonstrate Neon, a number of widgets are provided, along with a dataset that the widgets can operate on.  
+Neon is a framework and provides middleware services to widget developers.  As a way to demonstrate Neon, a number of widgets are provided, along with a dataset that the widgets can operate on.
+
+The Demo Widgets are not really intended to be an end-user application.  They exist to show off what Neon provides.  The individual widgets do not know about each other;  they are independent visual representations of the data.  What Neon does is provide a common Data access API so they can all get the data the same way, and an Interaction API so that they can set and respond to Filters.  What this means to you is that **you** can create a widget and add it without need to understand the internals of the other widgets or what they are doing.  You just use the Data API, respond to data change events, and send out data change events, and Neon tracks the data to keep all the widgets in sync. 
 
 # Prerequisites
 
@@ -84,11 +86,3 @@ The map widget can show data in point format as well as a heatmap.  Click the Ge
 
 
 ![Quarry Data Filter Result California](https://github.com/NextCenturyCorporation/neon/wiki/neondemowidgets_11_quarryMapWithPoints.png)
-
-# Conclusion
-
-The Demo Widgets are not really intended to be an end-user application.  They exist to show off what Neon provides.  The individual widgets do not know about each other;  they are independent visual representations of the data.  What Neon does is provide a common Data access API so they can all get the data the same way, and an Interaction API so that they can set and respond to Filters.  What this means to you is that **you** can create a widget and add it without need to understand the internals of the other widgets or what they are doing.  You just use the Data API, respond to data change events, and send out data change events, and Neon tracks the data to keep all the widgets in sync.  
-
-
-
-
