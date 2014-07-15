@@ -42,7 +42,7 @@ The demo application comes with 5 widgets.  They are:
 
 Here, we use the Timeline widget to look at a particular time range.  Left-click on the Timeline widget to start the beginning of the time range and drag to set the end of the time range.  When you release the mouse, the other widgets will update based on the time range selected.  Note that the number of records changed to 1998 (rather than the original number) and the map has changed.  In Neon terminology, we have added a **Filter** to the data;  Neon is using the Alerting API to let the other widgets know that the data has changed, and uses the Data API to apply the Filter to those widgets.  Note that there is a new 'Filter X' icon on the upper right.
 
-![The Timeline Widget](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_timeselection)
+![The Timeline Widget](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_timeselection.png)
 
 Try clicking in the middle of the selected time range and dragging it left and right. The other widgets will update appropriately.  Note that earthquakes seem pretty well distributed over days of the week and hour of the day.  Many data sets will show definite daily and hourly patterns, but it's reasonable that earthquakes don't depend on the time of day!  
 
@@ -54,7 +54,7 @@ The Line/Bar Graph widget can be used to plot most of the types of data in the d
 
 After you've selected your field combination and plotted multiple series on the line chart, you can mouse over to display tooltips showing the exact counts for each series per day.
 
-![Line Chart Tooltip](https://github.com/NextCenturyCorporation/neon/wikiimages//neondemo_linecharttooltip.png)
+![Line Chart Tooltip](https://github.com/NextCenturyCorporation/neon/wiki/images/neondemo_linecharttooltip.png)
 
 # Zoom, Pan, and Filter in the Map Widget
 
