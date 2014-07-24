@@ -36,7 +36,7 @@ You can also run the Neon framework directly from the source tree using an embed
 
         ./gradlew jettyRun
 
-Neon will be available at **http://localhost:8080/neon/js/neon.js** and the examples are available at **http://localhost:8080/neon/examples**.
+Neon will be available at **http://localhost:8080/neon/js/neon.js** and the examples are available at **http://localhost:8080/neon/examples**.  The example angular application is at **http://localhost:8080/neon/examples/angular-demo/app/**. 
 
 When running Neon using Jetty, the Jetty server does not need to be restarted when source code changes are made. However, when you modify groovy code, you will need to recompile the code with the command, `groovy compileGroovy`, for Jetty to reload the changes.
 
