@@ -25,16 +25,18 @@ The Neon framework is built on two powerful APIs:
 
 Neon's best features are its ability to help developers create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for [[deploying Neon|Deploying Neon]] and [[using the example app|Demo-Widget-QuickStart-Guide]].
 
-##Getting Started with Neon##
+##Getting Started with Development with Neon##
 If you are a developer looking to get started with Neon, the best place to begin is by following the [[developer quick start guide|Developer Quick Start Guide]], which gives instructions on creating a simple Neon application.
 
 ##Documentation##
 
-[[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
+[[Requirements]] - List of software that Neon uses for building and deploying.  
 
 [[Build Instructions]] - Includes instructions for building the Neon WAR file from source code and lists Neon's external dependencies.
 
 [[Deploying Neon]] - Includes instructions for deploying the Neon application to a web server.
+
+[[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
 
 Visit the [Neon Framework Website][2]
 
