@@ -38,7 +38,7 @@ If you are a developer looking to get started with Neon, the best place to begin
 
 [[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
 
-Visit the [Neon Framework Website][2]
+Visit the [Neon Framework Website][2] to view the APIs that Neon provides or download Neon.
 
 For support or other questions, email the Neon team: **neon-support@nextcentury.com**
 
