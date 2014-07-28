@@ -6,7 +6,7 @@ Additional instructions are included for running Neon inside of an embedded Jett
     to allow easy communication with servers running on other ports/hosts.
 
 ##Vagrant and Puppet##
-A CentOS sever running the Neon *war* within Tomcat7 can easily be created using [Vagrant][2] with the *VagrantFile* included in the [Neon repository][5]. See the [[Running with Vagrant]] and [[Configuring with Puppet]] pages for more details.
+A CentOS server running the Neon *war* within Tomcat7 can easily be created using [Vagrant][2] with the *VagrantFile* included in the [Neon repository][5]. See the [[Running with Vagrant]] and [[Configuring with Puppet]] pages for more details.
 
 ##Deploying Neon to Tomcat##
 ###Download and Deploy###
