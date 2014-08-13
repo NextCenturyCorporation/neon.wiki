@@ -9,7 +9,7 @@ Vagrant is a tool used to quickly create fully configured virtual machines based
 ### Running Vagrant###
 
 #### VirtualBox ####
-Executing the command `vagrant up` will create a virtual machine on VirtualBox
+Executing the command `vagrant up virtualbox` will create a virtual machine on VirtualBox.  
 
 This machine will be configured with:
  * Java 7
