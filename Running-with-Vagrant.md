@@ -3,8 +3,8 @@ Vagrant is a tool used to quickly create fully configured virtual machines based
 
 ### Prerequisites ###
 1. Vagrant - Vagrant can be downloaded from [vagrantup.com][1]
-  1. After installing Vagrant, if using OpenStack to run the virtual machine, run the command `vagrant plugin install vagrant-openstack-plugin`
 1. [VirtualBox][2] **_OR_** an OpenStack server
+  1. After installing Vagrant, if using OpenStack to run the virtual machine, run the command `vagrant plugin install vagrant-openstack-plugin`
 
 ### Running Vagrant###
 
