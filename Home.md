@@ -28,10 +28,9 @@ Neon's best features are its ability to help developers create useful data explo
 ## Want to See Neon Working? ##
 
 [[Click here|http://54.88.152.130:8080/neon-examples/angular-demo/app/#]].  This is our example application,
-included in the distribution, showing off the features of Neon.  Please note: The application is not Neon!  
-Neon is the middleware that makes the application possible.
+included in the distribution, showing off the features of Neon.  Please note: The application is not Neon!  Neon is the middleware that makes the application possible.
 
-Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set and receive get data from Neon, and receive alerts that they should update their view, through Neon. 
+Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. 
 
 ##Getting Started with Development with Neon##
 If you are a developer looking to get started with Neon, the best place to begin is by following the [[developer quick start guide|Developer Quick Start Guide]], which gives instructions on creating a simple Neon application.
