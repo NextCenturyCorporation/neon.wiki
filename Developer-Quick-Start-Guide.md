@@ -23,7 +23,7 @@ database.
 Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
 you can easily start the server with
 
-    gradlew jettyRun
+    ./gradlew jettyRun
 
 # Hello, Neon
 To start with, create a minimal Neon web page as below.  Create a directory called quickstart under examples.  In that directory, create a file called index.html and copy the following into it:
