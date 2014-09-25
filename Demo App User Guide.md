@@ -4,19 +4,9 @@ Neon is a framework and provides middleware services to widget developers.  As a
 
 The demo widgets are not really intended to be an end-user application. They exist to show off what Neon provides.  The individual widgets do not know about each other; they are independent visual representations of the data.  What Neon does is provide a common Data Access API so they can all get the data the same way, and an Interaction API so that they can set and respond to Filters.  What this means to you is that **you** can create a widget and add it to a common application without needing to understand the internals of the other widgets or what they are doing.  You just use the Data API, respond to data change events, and send out data change events, and Neon tracks the data to keep all the widgets in sync.
 
-# Prerequisites
+# Getting Started
 
-To view the Demo, you will need to connect to an instance of Neon and the demo widgets running on a system.  We hope to eventually set up a public demonstration system, but in the meantime, to run the demo on your own system you need to have: 
-* downloaded Neon or cloned its source
-* installed mongodb and started it 
-* have loaded the earthquake data (under neon/examples/angular-demo/data) into Mongo
-* started the Neon server, either through the vagrant file, dropping the war into Tomcat, or starting it using the command line with jettyRun
-
-Alternatively, refer to [[Running with Vagrant]] to quickly start and configure a virtual machine running the neon server on VirtualBox or an OpenStack instance.
-
-# Connecting to the Neon Demo 
-
-Assuming that you are running on your local system using Jetty, then the URL would be:  http://localhost:8080/neon/examples/angular-demo/app/  .  If you are using a non-local server, then change localhost to the machine name.  
+To start up and begin using the Neon demo app, refer to the instructions in the [Neon Overview](https://github.com/NextCenturyCorporation/neon/blob/master/README.md) 
 
 # Initial Screen
 
