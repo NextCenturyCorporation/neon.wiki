@@ -8,4 +8,4 @@
 * [[Deploying Neon]]
   * [[Running with Vagrant]]
   * [[Configuring with Puppet]]
-* [[Demo App Quickstart|Demo App QuickStart Guide]]
+* [[Demo App User Guide]]
