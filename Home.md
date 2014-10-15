@@ -17,7 +17,7 @@ Neon is a software platform designed to help you, as a developer, to integrate y
 
 The Neon framework is built on two powerful APIs:
 
-**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB][4] and [Shark][7] are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes][6] for more information about data access in Neon.
+**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB][4] and [Spark SQL][7] are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes][6] for more information about data access in Neon.
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
@@ -59,4 +59,4 @@ Copyright 2014 [Next Century Corporation][3]
 [4]: http://www.mongodb.org/
 [5]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
 [6]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html
-[7]: http://shark.cs.berkeley.edu/
+[7]: https://spark.apache.org/sql/
