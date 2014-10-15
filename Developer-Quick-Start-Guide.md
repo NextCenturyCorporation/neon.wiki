@@ -10,10 +10,10 @@ Neon provides a JavaScript API, which is the quickest and easiest way to query t
 Additionally, there are several software dependencies needed in order to run the Neon Server. These dependencies can be found on [[the requirements page|Requirements]].
 
 ####Database and Data####
-The Neon server queries against a **MongoDB** or **Shark** server.
+The Neon server queries against a **MongoDB** or **Spark SQL** server.
 Because MongoDB is the easiest to install and start, this guide will assume that you are using a 
 MongoDB server. Switching between the database types is easy, so if you will eventually write 
-applications for use with Shark, then the material here will apply equally well. 
+applications for use with Spark SQL, then the material here will apply equally well. 
 
 To load an example 
 data set into your MongoDB server, the instructions in [the examples README file][1] will create an *earthquakes* collection in the *test*
