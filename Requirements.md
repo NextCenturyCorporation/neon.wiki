@@ -22,12 +22,13 @@ While Neon uses Gradle 1.x as its build system, you do not need to download and 
 
 ## Run-time Dependencies ##
 #### Mongo Database ####
-Neon supports Mongo and Shark database systems. We recommend first time users download Mongo and configure Neon to use this database. 
+Neon supports Mongo and Spark SQL database systems. We recommend first time users download Mongo and configure Neon to use this database. 
  * [Install MongoDB](http://docs.mongodb.org/manual/installation/).
 
-####Shark Database \(optional)####
-Neon also supports Shark database systems. Installation instructions for the Shark database are found [here](https://github.com/amplab/shark/wiki).
- * Download [Shark](https://github.com/amplab/shark/releases)
+####Spark SQL Database \(optional)####
+Neon also supports Spark database systems. Installation instructions for the Spark SQL database are found [here](https://spark.apache.org/docs/latest/).
+ * Download [Spark](https://spark.apache.org/downloads.html)
+ * For testing purposes, you can use this Vagrant [Spark SQL VM](https://github.com/NextCenturyCorporation/vagrant-spark-sql-jdbc)
 
 ####Tomcat#####
 For production environments, we recommend running Neon inside a Tomcat web server. Tomcat is not required to build Neon, and for development purposes a Jetty server can be run from the command line using `./gradlew jettyRun`. Instructions for running Neon inside of Tomcat are found on the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) page. 
