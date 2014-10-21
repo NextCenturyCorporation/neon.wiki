@@ -8,4 +8,4 @@
 * [[Deploying Neon]]
   * [[Running with Vagrant]]
   * [[Configuring with Puppet]]
-* [[Demo App User Guide]]
+* [Neon Geo Temporal Dashboard](https://github.com/NextCenturyCorporation/neon-gtd)
