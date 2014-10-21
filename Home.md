@@ -45,7 +45,7 @@ If you are a developer looking to get started with Neon, the best place to begin
 
 [[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
 
-[[Demo App QuickStart Guide]] - A full-featured Angular app that comes with Neon, to show how it works.
+[Neon Geo Temporal Dashboard][8] - A data analysis web application that deploys alongside core Neon and demonstrates how to use the Neon JavaScript libraries to explore a data set and coordinate filters amongst multiple aggregate views.
 
 Visit the [Neon Framework Website][2] to view the APIs that Neon provides or download Neon.
 
@@ -60,3 +60,4 @@ Copyright 2014 [Next Century Corporation][3]
 [5]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
 [6]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html
 [7]: https://spark.apache.org/sql/
+[8]: https://github.com/NextCenturyCorporation/neon-gtd.git
