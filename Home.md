@@ -21,19 +21,14 @@ The Neon framework is built on two powerful APIs:
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
-## What can Neon do? ##
-
-Neon's best features are its ability to help developers create useful data exploration applications comprised of combinations of analysis and visualization widgets and its capacity to explore a wide variety of data sets. This feature is best demonstrated through example. Currently, our developers are working on several examples of widgets to showcase Neon's capabilities. Refer to the documentation for [[deploying Neon|Deploying Neon]] and [[using the example app|Demo-App-QuickStart-Guide]].
-
 ## Want to See Neon Working? ##
 
-[[Click here|http://54.88.152.130:8080/neon-examples/angular-demo/app/#]].  This is our example application,
-included in the distribution, showing off the features of Neon.  Please note: The application is not Neon!  Neon is the middleware that makes the application possible.
+[[Click here|http://54.88.152.130:8080/neon-examples/angular-demo/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server. Additionally, each of the dashboard components can function as a widget within the [OZONE Widget Framework][10].
 
-Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. 
+Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. Code for this example is available [here][8].
 
 ##Getting Started with Development with Neon##
-If you are a developer looking to get started with Neon, the best place to begin is by following the [[developer quick start guide|Developer Quick Start Guide]], which gives instructions on creating a simple Neon application.
+If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon Git][1] repository, verifying that your development environment meets the necessary [[Requirements]] and diving into the [[developer quick start guide|Developer Quick Start Guide]], which gives instructions for creating a simple Neon application.
 
 ##Documentation##
 
@@ -61,3 +56,5 @@ Copyright 2014 [Next Century Corporation][3]
 [6]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html
 [7]: https://spark.apache.org/sql/
 [8]: https://github.com/NextCenturyCorporation/neon-gtd.git
+[9]: https://www.angularjs.org
+[10]: http://www.owfgoss.org/
