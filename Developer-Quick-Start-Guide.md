@@ -181,4 +181,4 @@ pieces of code that are querying and/or filtering. Each thing that adds a filter
 need to use a different filter key, and anything that queries would just need to update when a
 `filtersChanged` event occurs.
 
-[1]: https://github.com/NextCenturyCorporation/neon/blob/master/examples/angular-demo/data/README.md
+[1]: https://raw.githubusercontent.com/NextCenturyCorporation/neon/master/examples/README.md
