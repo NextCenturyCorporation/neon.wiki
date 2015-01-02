@@ -23,7 +23,7 @@ The Neon framework is built on two powerful APIs:
 
 ## Want to See Neon Working? ##
 
-[[Click here|http://54.88.152.130:8080/neon-examples/angular-demo/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server. Additionally, each of the dashboard components can function as a widget within the [OZONE Widget Framework][10].
+[[Click here|http://demo.neonframework.org/neon-examples/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server. Additionally, each of the dashboard components can function as a widget within the [OZONE Widget Framework][10].
 
 Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. Code for this example is available [here][8].
 
