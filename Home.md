@@ -52,8 +52,8 @@ Copyright 2014 [Next Century Corporation][3]
 [2]: http://neonframework.org/
 [3]: http://www.nextcentury.com/
 [4]: http://www.mongodb.org/
-[5]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
-[6]: http://neonframework.org/apidocs/latest/jsdocs/classes/neon.query.Query.html
+[5]: http://neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
+[6]: http://neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.query.Query.html
 [7]: https://spark.apache.org/sql/
 [8]: https://github.com/NextCenturyCorporation/neon-gtd.git
 [9]: https://www.angularjs.org
