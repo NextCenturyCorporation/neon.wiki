@@ -21,6 +21,10 @@ The Neon framework is built on two powerful APIs:
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
+The Neon architecture is shown below.  The JavaScript client library provides access to the APIs discussed above.  The Neon server provides RESTful services that your application can call directly as well;  to see the REST API, [[click here|https://github.com/NextCenturyCorporation/neon/wiki/application.wadl]]
+
+![Neon Architecture](https://github.com/NextCenturyCorporation/neon/wiki/NeonArchitecture.png)
+
 ## Want to See Neon Working? ##
 
 [[Click here|http://demo.neonframework.org/neon-examples/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server. Additionally, each of the dashboard components can function as a widget within the [OZONE Widget Framework][10].
