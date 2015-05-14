@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
-<?xml-stylesheet type="text/xsl" href="./wadl.xsl"?>
+<?xml-stylesheet type="text/xsl" href="https://raw.githubusercontent.com/wiki/NextCenturyCorporation/neon/wadl.xsl"?>
 <application xmlns="http://wadl.dev.java.net/2009/02">
     <doc xmlns:jersey="http://jersey.java.net/" jersey:generatedBy="Jersey: 1.15 10/30/2012 02:40 PM"/>
     <grammars/>
