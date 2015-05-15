@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<html xmlns="http://www.w3.org/1999/xhtml"><head><meta charset="UTF-8"/><style type="text/css">
+        body {
+            font-family: sans-serif;
+            font-size: 0.85em;
+            margin: 2em 2em;
+        }
+        .methods {
+            margin-left: 2em; 
+            margin-bottom: 2em;
+        }
+        .method {
+            background-color: #eef;
+            border: 1px solid #DDDDE6;
+            padding: .5em;
+            margin-bottom: 1em;
+            width: 50em
+        }
+        .methodNameTable {
+            width: 100%;
+            border: 0px;
+            border-bottom: 2px solid white;
+            font-size: 1.4em;
+        }
+        .methodNameTd {
+            background-color: #eef;
+        }
+        h1 {
+            font-size: 2m;
+            margin-bottom: 0em;
+        }
+        h2 {
+            border-bottom: 1px solid black;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+            font-size: 1.5em;
+           }
+        h3 {
+            color: #FF6633;
+            font-size: 1.35em;
+            margin-top: .5em;
+            margin-bottom: 0em;
+        }
+        h5 {
+            font-size: 1.2em;
+            color: #99a;
+            margin: 0.5em 0em 0.25em 0em;
+        }
+        h6 {
+            color: #700000;
+            font-size: 1em;
+            margin: 1em 0em 0em 0em;
+        }
+        .h7 {
+            margin-top: .75em;
+            font-size: 1em;
+            font-weight: bold;
+            font-style: italic;
+            color: blue;
+        }
+        .h8 {
+            margin-top: .75em;
+            font-size: 1em;
+            font-weight: bold;
+            font-style: italic;
+            color: black;
+        }
+        tt {
+            font-size: 1em;
+        }
+        table {
+            margin-bottom: 0.5em;
+            border: 1px solid #E0E0E0;
+        }
+        th {
+            text-align: left;
+            font-weight: normal;
+            font-size: 1em;
+            color: black;
+            background-color: #DDDDE6;
+            padding: 3px 6px;
+            border: 1px solid #B1B1B8;
+        }
+        td {
+            padding: 3px 6px;
+            vertical-align: top;
+            background-color: #F6F6FF;
+            font-size: 0.85em;
+        }
+        p {
+            margin-top: 0em;
+            margin-bottom: 0em;
+        }
+        td.summary {
+            background-color: white;
+        }
+        td.summarySeparator {
+            padding: 1px;
+        }
+    </style><title>
+            Neon RESTful interface
+        </title></head><body><h1>
+            Neon RESTful interface
+        </h1><h2>Summary</h2><table><tr><th>Resource</th><th>Method</th><th>Description</th></tr><tr><td class="summary"><a href="#id0xd8c4500">http://localhost:8080/neon/services/infoservice/version</a></td><td class="summary"><a href="#showNeonVersion">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd8e6300">http://localhost:8080/neon/services/selectionservice/clearselection</a></td><td class="summary"><a href="#clearSelection">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd8e6c00">http://localhost:8080/neon/services/selectionservice/removeselection</a></td><td class="summary"><a href="#removeSelection">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd8e7580">http://localhost:8080/neon/services/selectionservice/addselection</a></td><td class="summary"><a href="#addSelection">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd8e7e00">http://localhost:8080/neon/services/selectionservice/replaceselection</a></td><td class="summary"><a href="#replaceSelection">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd8ff900">http://localhost:8080/neon/services/languageservice/query/{host}/{databaseType}</a></td><td class="summary"><a href="#executeQuery">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd900e80">http://localhost:8080/neon/services/queryservice/query/{host}/{databaseType}</a></td><td class="summary"><a href="#executeQuery">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xd921500">http://localhost:8080/neon/services/queryservice/fields/{host}/{databaseType}/{databaseName}/{tableName}</a></td><td class="summary"><a href="#getFields">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xdefc700">http://localhost:8080/neon/services/queryservice/querygroup/{host}/{databaseType}</a></td><td class="summary"><a href="#executeQueryGroup">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe255600">http://localhost:8080/neon/services/queryservice/tablesandfields/{host}/{databaseType}/{databaseName}</a></td><td class="summary"><a href="#getTablesAndFields">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe36d480">http://localhost:8080/neon/services/queryservice/tablenames/{host}/{databaseType}/{database}</a></td><td class="summary"><a href="#getTableNames">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe5af180">http://localhost:8080/neon/services/queryservice/columnmetadata/{databaseName}/{tableName}</a></td><td class="summary"><a href="#getColumnMetadata">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xdefbf80">http://localhost:8080/neon/services/queryservice/databasenames/{host}/{databaseType}</a></td><td class="summary"><a href="#getDatabaseNames">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe5be780">http://localhost:8080/neon/services/filterservice/addfilter</a></td><td class="summary"><a href="#addFilter">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe5bf000">http://localhost:8080/neon/services/filterservice/filters/{databaseName}/{tableName}</a></td><td class="summary"><a href="#getFilters">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe5bfa80">http://localhost:8080/neon/services/filterservice/replacefilter</a></td><td class="summary"><a href="#replaceFilter">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe604e80">http://localhost:8080/neon/services/filterservice/clearfilters</a></td><td class="summary"><a href="#clearFilters">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe837300">http://localhost:8080/neon/services/filterservice/removefilter</a></td><td class="summary"><a href="#removeFilter">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe838c00">http://localhost:8080/neon/services/widgetservice/savestate</a></td><td class="summary"><a href="#saveState">POST</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe854c80">http://localhost:8080/neon/services/widgetservice/restorestate/{instanceId}</a></td><td class="summary"><a href="#restoreState">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe857880">http://localhost:8080/neon/services/widgetservice/widgetinitialization/{widgetId}</a></td><td class="summary"><a href="#getWidgetInitialization">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe859380">http://localhost:8080/neon/services/widgetservice/widgetdataset/{databaseName}/{tableName}/{widgetId}/</a></td><td class="summary"><a href="#getWidgetDatasetData">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0xe874200">http://localhost:8080/neon/services/widgetservice/instanceid</a></td><td class="summary"><a href="#getInstanceId">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0x106d4300">http://localhost:8080/neon/services/mongomap/tile</a></td><td class="summary"><a href="#getTile">GET</a><br/></td><td class="summary"><br/></td></tr><tr><td class="summarySeparator"/><td class="summarySeparator"/><td class="summarySeparator"/></tr><tr><td class="summary"><a href="#id0x106d5e00">http://localhost:8080/neon/services/mongotagcloud/tagcounts</a></td><td class="summary"><a href="#getTagCounts">GET</a><br/></td><td class="summary"><br/></td></tr></table><p/><h2>Resources</h2><br/><h3><a name="id0xd8c4500">http://localhost:8080/neon/services/infoservice/version</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="showNeonVersion">GET</a></td><td class="methodNameTd" style="text-align: right">showNeonVersion() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em">
+                        unspecified
+                    </div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd8e6300">http://localhost:8080/neon/services/selectionservice/clearselection</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="clearSelection">POST</a></td><td class="methodNameTd" style="text-align: right">clearSelection() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em">
+                        unspecified
+                    </div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd8e6c00">http://localhost:8080/neon/services/selectionservice/removeselection</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="removeSelection">POST</a></td><td class="methodNameTd" style="text-align: right">removeSelection() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">text/plain</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd8e7580">http://localhost:8080/neon/services/selectionservice/addselection</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="addSelection">POST</a></td><td class="methodNameTd" style="text-align: right">addSelection() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd8e7e00">http://localhost:8080/neon/services/selectionservice/replaceselection</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="replaceSelection">POST</a></td><td class="methodNameTd" style="text-align: right">replaceSelection() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd8ff900">http://localhost:8080/neon/services/languageservice/query/{host}/{databaseType}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="executeQuery">POST</a></td><td class="methodNameTd" style="text-align: right">executeQuery() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr></table><p/><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/x-www-form-urlencoded</td><td/></tr><tr><td style="padding: 0em, 0em, 0em, 2em"><div class="h7">query params</div><table><tr><td style="font-weight: bold">text</td><td>xs:string</td></tr></table><p/></td></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd900e80">http://localhost:8080/neon/services/queryservice/query/{host}/{databaseType}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="executeQuery">POST</a></td><td class="methodNameTd" style="text-align: right">executeQuery() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr></table><p/><div class="h7">query params</div><table><tr><td style="font-weight: bold">ignoreFilters</td><td>xs:boolean<br/>default: <tt>false</tt></td></tr><tr><td style="font-weight: bold">selectionOnly</td><td>xs:boolean<br/>default: <tt>false</tt></td></tr><tr><td style="font-weight: bold">ignoredFilterIds</td><td>xs:string</td></tr></table><p/><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xd921500">http://localhost:8080/neon/services/queryservice/fields/{host}/{databaseType}/{databaseName}/{tableName}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getFields">GET</a></td><td class="methodNameTd" style="text-align: right">getFields() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">databaseName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr><tr><td style="font-weight: bold">tableName</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xdefc700">http://localhost:8080/neon/services/queryservice/querygroup/{host}/{databaseType}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="executeQueryGroup">POST</a></td><td class="methodNameTd" style="text-align: right">executeQueryGroup() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr></table><p/><div class="h7">query params</div><table><tr><td style="font-weight: bold">ignoreFilters</td><td>xs:boolean<br/>default: <tt>false</tt></td></tr><tr><td style="font-weight: bold">selectionOnly</td><td>xs:boolean<br/>default: <tt>false</tt></td></tr></table><p/><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe255600">http://localhost:8080/neon/services/queryservice/tablesandfields/{host}/{databaseType}/{databaseName}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getTablesAndFields">GET</a></td><td class="methodNameTd" style="text-align: right">getTablesAndFields() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">databaseName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe36d480">http://localhost:8080/neon/services/queryservice/tablenames/{host}/{databaseType}/{database}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getTableNames">GET</a></td><td class="methodNameTd" style="text-align: right">getTableNames() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr><tr><td style="font-weight: bold">database</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe5af180">http://localhost:8080/neon/services/queryservice/columnmetadata/{databaseName}/{tableName}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getColumnMetadata">GET</a></td><td class="methodNameTd" style="text-align: right">getColumnMetadata() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">tableName</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xdefbf80">http://localhost:8080/neon/services/queryservice/databasenames/{host}/{databaseType}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getDatabaseNames">GET</a></td><td class="methodNameTd" style="text-align: right">getDatabaseNames() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseType</td><td>xs:string</td></tr><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe5be780">http://localhost:8080/neon/services/filterservice/addfilter</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="addFilter">POST</a></td><td class="methodNameTd" style="text-align: right">addFilter() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe5bf000">http://localhost:8080/neon/services/filterservice/filters/{databaseName}/{tableName}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getFilters">GET</a></td><td class="methodNameTd" style="text-align: right">getFilters() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">tableName</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe5bfa80">http://localhost:8080/neon/services/filterservice/replacefilter</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="replaceFilter">POST</a></td><td class="methodNameTd" style="text-align: right">replaceFilter() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe604e80">http://localhost:8080/neon/services/filterservice/clearfilters</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="clearFilters">POST</a></td><td class="methodNameTd" style="text-align: right">clearFilters() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em">
+                        unspecified
+                    </div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe837300">http://localhost:8080/neon/services/filterservice/removefilter</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="removeFilter">POST</a></td><td class="methodNameTd" style="text-align: right">removeFilter() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">text/plain</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe838c00">http://localhost:8080/neon/services/widgetservice/savestate</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="saveState">POST</a></td><td class="methodNameTd" style="text-align: right">saveState() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div><h6>responses</h6><div style="margin-left: 2em">
+                        unspecified
+                    </div></div></div><h3><a name="id0xe854c80">http://localhost:8080/neon/services/widgetservice/restorestate/{instanceId}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="restoreState">GET</a></td><td class="methodNameTd" style="text-align: right">restoreState() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">instanceId</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe857880">http://localhost:8080/neon/services/widgetservice/widgetinitialization/{widgetId}</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getWidgetInitialization">GET</a></td><td class="methodNameTd" style="text-align: right">getWidgetInitialization() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">widgetId</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe859380">http://localhost:8080/neon/services/widgetservice/widgetdataset/{databaseName}/{tableName}/{widgetId}/</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getWidgetDatasetData">GET</a></td><td class="methodNameTd" style="text-align: right">getWidgetDatasetData() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">template params</div><table><tr><td style="font-weight: bold">databaseName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">tableName</td><td>xs:string</td></tr><tr><td style="font-weight: bold">widgetId</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json</td><td/></tr></table></div></div></div></div><h3><a name="id0xe874200">http://localhost:8080/neon/services/widgetservice/instanceid</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getInstanceId">GET</a></td><td class="methodNameTd" style="text-align: right">getInstanceId() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">query params</div><table><tr><td style="font-weight: bold">qualifier</td><td>xs:string</td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">text/plain</td><td/></tr></table></div></div></div></div><h3><a name="id0x106d4300">http://localhost:8080/neon/services/mongomap/tile</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getTile">GET</a></td><td class="methodNameTd" style="text-align: right">getTile() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">query params</div><table><tr><td style="font-weight: bold">HOST</td><td>xs:string</td></tr><tr><td style="font-weight: bold">DB</td><td>xs:string</td></tr><tr><td style="font-weight: bold">LAYERS</td><td>xs:string</td></tr><tr><td style="font-weight: bold">BBOX</td><td>xs:string</td></tr><tr><td style="font-weight: bold">WIDTH</td><td>xs:int</td></tr><tr><td style="font-weight: bold">HEIGHT</td><td>xs:int</td></tr><tr><td style="font-weight: bold">MINALPHA</td><td>xs:float<br/>default: <tt>0.5f</tt></td></tr><tr><td style="font-weight: bold">MAXCOUNT</td><td>xs:int<br/>default: <tt>100</tt></td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">image/png</td><td/></tr></table></div></div></div></div><h3><a name="id0x106d5e00">http://localhost:8080/neon/services/mongotagcloud/tagcounts</a></h3><p/><h5>Methods</h5><div class="methods"><div class="method"><table class="methodNameTable"><tr><td class="methodNameTd" style="font-weight: bold"><a name="getTagCounts">GET</a></td><td class="methodNameTd" style="text-align: right">getTagCounts() 
+                            </td></tr></table><p/><h6>request</h6><div style="margin-left: 2em"><div class="h7">query params</div><table><tr><td style="font-weight: bold">host</td><td>xs:string</td></tr><tr><td style="font-weight: bold">db</td><td>xs:string</td></tr><tr><td style="font-weight: bold">collection</td><td>xs:string</td></tr><tr><td style="font-weight: bold">arrayfield</td><td>xs:string</td></tr><tr><td style="font-weight: bold">limit</td><td>xs:int<br/>default: <tt>50</tt></td></tr></table><p/></div><h6>responses</h6><div style="margin-left: 2em"><div class="h8">status: </div>
+                                    200 - OK
+                                <div style="margin-left: 2em"><div class="h7">representations</div><table><tr><td style="font-weight: bold">application/json; charset=UTF-8</td><td/></tr></table></div></div></div></div></body></html>
