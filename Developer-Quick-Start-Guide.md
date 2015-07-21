@@ -35,10 +35,9 @@ To start with, create a minimal Neon web page as below.  Create a directory call
     <script>
         neon.SERVER_URL = "/neon";
         var connection = new neon.query.Connection();
-        connection.connect(neon.query.Connection.MONGO,"localhost");
-        connection.use("test");
+        connection.connect(neon.query.Connection.MONGO, "localhost");
 
-        var query = new neon.query.Query().selectFrom("earthquakes").aggregate("avg", "depth");
+        var query = new neon.query.Query().selectFrom("test", "earthquakes").aggregate("avg", "depth");
 
         //Execute the query and display the results.
         connection.executeQuery(query, function (result) {
@@ -72,29 +71,22 @@ apps, so the next example will allow the user to select the host, database, and 
     <script src="http://localhost:8080/neon/js/neon.js"></script>
     <script>
         neon.SERVER_URL = "/neon";
+        var channel = "dataset_changed";
 
         // In a separate scope, create the code that will update the 'result' field.
         (function() {
             var messenger = new neon.eventing.Messenger();
             var connection = new neon.query.Connection();
-            var table = "";
             // This function issues a query and updates the 'result' field.
-            var updateResult = function() {
-                var query = new neon.query.Query().selectFrom(table).aggregate("avg", "depth");
+            var updateResult = function(message) {
+                connection.connect(message.datastore, message.hostname);
+                var query = new neon.query.Query().selectFrom(message.database, message.table).aggregate("avg", "depth");
                 connection.executeQuery(query, function(result) {
                     $("#result").html(JSON.stringify(result.data));
                 });
             };
-            // Update the result when the dataset changes or the filters change
-            messenger.events({
-                activeDatasetChanged: function(message) {
-                    connection.connect(message.datastore, message.hostname);
-                    connection.use(message.database);
-                    table = message.table;
-                    updateResult();
-                },
-                filtersChanged: updateResult
-            });
+            // Update the result when the dataset changes
+            messenger.subscribe(channel, updateResult);
         })();
 
         neon.ready(function() {
@@ -106,7 +98,7 @@ apps, so the next example will allow the user to select the host, database, and 
                     table: $("#tableName").val()
                 };
                 var messenger = new neon.eventing.Messenger();
-                messenger.publish(neon.eventing.channels.ACTIVE_DATASET_CHANGED, message);
+                messenger.publish(channel, message);
             });
         });
     </script>
@@ -124,61 +116,109 @@ apps, so the next example will allow the user to select the host, database, and 
 </html>
 ```
 Notice that the click handler and the query code are completely independent thanks to Neon's 
-messenger. When the click handler sends the `neon.eventing.channels.ACTIVE_DATASET_CHANGED`
-message, the `activeDatasetChanged` handler is called. The `filtersChanged` handler isn't being 
-used in this example, but the next section will change that.
+messenger. When the click handler publishes the message to the 'dataset_changed' channel, any subscriber to that channel will recieve the message. In this case, the function updateResult is called. Any number of publish/subscribes can be used,
+as long as the matching publish and subscribes use the same channel name.
 
 Also, for a more polished application, you would want to use the Connection functions
 `getDatabaseNames()` and `getTableNames()` to present users with a list of databases and tables
 on the host that they specified.
 
 # Filtering
-This section will allow the user to filter by earthquake magnitude. To the 
-example above, add the following JavaScript (at the beginning or the end of the script tag, it
-doesn't matter where):
-
-```javascript
-neon.ready(function() {
-    var $magnitude = $("#magnitude");
-    var filterKey = "magnitudeFilter";
-    var messenger = new neon.eventing.Messenger();
-    var connection = new neon.query.Connection();
-    var database = "";
-    var table = "";
-
-    var updateMagnitudeFilter = function() {
-        var magnitude = Number($magnitude.val());
-        var whereClause = neon.query.where("mag", ">=", magnitude);
-        var filter = new neon.query.Filter().selectFrom(database, table).where(whereClause);
-        messenger.replaceFilter(filterKey, filter);
-    };
-
-    // When the drop down selection changes, update the filters
-    $magnitude.change(updateMagnitudeFilter);
-
-    // When the dataset changes, update the drop down
-    messenger.events({
-        activeDatasetChanged: function(message) {
-            database = message.database;
-            table = message.table;
-            connection.connect(message.datastore, message.hostname);
-            connection.use(database);
-            updateMagnitudeFilter();
-        }
-    });
-});
-```
-
-And add this line of HTML between the connect button and the results:
+This section will allow the user to filter by earthquake magnitude.
 
 ```html
+<html>
+<head>
+    <script type="text/javascript" src="http://localhost:8080/neon/js/neon.js"></script>
+    <script type="text/javascript">
+        neon.SERVER_URL = "/neon";
+        var channel = "dataset_changed";
+
+        // In a separate scope, create the code that will update the 'result' field.
+        (function() {
+            var messenger = new neon.eventing.Messenger();
+            var connection = new neon.query.Connection();
+            var database = "";
+            var table = "";
+            // This function connects to the database and calls updateResult
+            var updateDataset = function(message) {
+                connection.connect(message.datastore, message.hostname);
+
+                database = message.database;
+                table = message.table;
+
+                updateResult();
+            }
+            // This function issues a query and updates the 'result' field.
+            var updateResult = function() {
+                var query = new neon.query.Query()
+                    .selectFrom(database, table)
+                    .aggregate("avg", "depth");
+
+                connection.executeQuery(query, function(result) {
+                    $("#result").html(JSON.stringify(result.data));
+                });
+            };
+
+            messenger.subscribe(channel, updateDataset);
+            messenger.events({
+                filtersChanged: updateResult
+            });
+        })();
+
+        neon.ready(function() {
+            var messenger = new neon.eventing.Messenger();
+            var connection = new neon.query.Connection();
+            var filterKey = "magnitudeFilter";
+            var database = "";
+            var table = "";
+
+            var updateMagnitudeFilter = function() {
+                var magnitude = Number($("#magnitude").val());
+                var whereClause = neon.query.where("mag", ">=", magnitude);
+                var filter = new neon.query.Filter().selectFrom(database, table).where(whereClause);
+                messenger.replaceFilter(filterKey, filter);
+            };
+
+            // When the drop down selection changes, update the filters
+            $("#magnitude").change(updateMagnitudeFilter);
+
+            $("#connectBtn").on('click', function() {
+                var message = {
+                    datastore: neon.query.Connection.MONGO,
+                    hostname: $("#hostName").val(),
+                    database: $("#dbName").val(),
+                    table: $("#tableName").val()
+                };
+
+                database = message.database;
+                table = message.table;
+
+                var messenger = new neon.eventing.Messenger();
+                messenger.publish(channel, message);
+            });
+        });
+    </script>
+</head>
+<body>
+<p>
+    Host:<input type="text" id="hostName" value="localhost"/>
+    <br/>Database:<input type="text" id="dbName" value="test"/>
+    <br/>Table:<input type="text" id="tableName" value="earthquakes"/>
+    <br/><button id="connectBtn">Connect</button>
+</p>
 <p>Only earthquakes with magnitude of at least <input type="text" id="magnitude" value="0"/></p>
+<p>Query results:</p>
+<p id="result"></p>
+</body>
+</html>
 ```
 
-Reload the page, and as you change the magnitude, the average will update. Note that the query code
-did not change at all; it gets the filter automatically. In fact, there could be many independent
-pieces of code that are querying and/or filtering. Each thing that adds a filter would just
-need to use a different filter key, and anything that queries would just need to update when a
-`filtersChanged` event occurs.
+Reload the page, connect to the database, and as you change the magnitude the average will update.
+A new messenger event has been added that watches the 'filtersChanged' event. When the magnitude
+changes, it connects to the database and replaces the filter, that has filter key 'magnitudeFilter',
+with a new one. Additonal filters can be added as long as each ones uses a different filter key. When any
+filters change, all 'filtersChanged' events are called. Neon has two other events as well:
+neon.eventing.channels.SELECTION_CHANGED and neon.eventing.channels.CONNECT_TO_HOST.
 
 [1]: https://raw.githubusercontent.com/NextCenturyCorporation/neon/master/examples/README.md
