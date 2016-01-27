@@ -24,7 +24,7 @@ Use the following steps to create and configure the **gradle.properties** file:
 
     and pass the additional Neon properties in using the `-P` flag (when running Gradle). For example:
 
-         ./gradlew jettyRun -Pmongo.hosts=localhost
+         ./gradlew jettyRun -Pmongo.host=localhost
 
 3. Customize the **gradle.properties** file with your system details. You may delete any properties you are not using. For example, delete the Tomcat deploy properties if you are not deploying to Tomcat. Configurable properties in the **gradle.properties** include:
 	
