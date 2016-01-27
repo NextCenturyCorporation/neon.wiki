@@ -14,8 +14,9 @@ The Neon source code is hosted on GitHub. In order to download the code from the
  * Download [Git](http://git-scm.com/)
 
 Example:
-`cd ~/workspace`
-`git clone https://github.com/NextCenturyCorporation/neon`
+
+    cd ~/workspace
+    git clone https://github.com/NextCenturyCorporation/neon
 
 #### Node.js/npm ####
 Node.js and npm are used to build the Neon JavaScript code.
