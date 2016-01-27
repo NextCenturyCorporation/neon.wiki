@@ -57,7 +57,7 @@ collection.  Navigate to the page http://localhost:8080/neon/examples/quickstart
 
     Query Results:
     
-    [{"_id":{},"avg(depth)":20.69557173747143}]
+    [{"_id":{},"avg(depth)":28.116509370540523}]
 
 # Handling Updates 
 The previous example was essentially a static page; it would have been just as easy for a
