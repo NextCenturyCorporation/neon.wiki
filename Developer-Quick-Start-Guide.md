@@ -16,8 +16,7 @@ MongoDB server. Switching between the database types is easy, so if you will eve
 applications for use with Spark SQL, then the material here will apply equally well. 
 
 To load an example 
-data set into your MongoDB server, the instructions in [the examples README file][1] will create an *earthquakes* collection in the *test*
-database.
+data set into your MongoDB server, go to the _neon/examples_ folder of the cloned repository and follow the instructions in [the examples README file][1].  This will create an *earthquakes* collection in the *test* database within MongoDB.
 
 # Starting the Neon server
 Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
