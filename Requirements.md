@@ -13,6 +13,10 @@ Neon is a Java application and therefore requires Java JDK. Java version 7 or 8 
 The Neon source code is hosted on GitHub. In order to download the code from the [Neon repository](https://github.com/NextCenturyCorporation/neon/), download Git and following the instruction for [cloning an existing repository](https://help.github.com/articles/fetching-a-remote). 
  * Download [Git](http://git-scm.com/)
 
+Example:
+`cd ~/workspace`
+`git clone https://github.com/NextCenturyCorporation/neon`
+
 #### Node.js/npm ####
 Node.js and npm are used to build the Neon JavaScript code.
  * Download the [Node.js installation](http://nodejs.org/download/), which includes npm
