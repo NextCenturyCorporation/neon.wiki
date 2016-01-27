@@ -7,7 +7,7 @@ The following build instructions are designed to help you build the Neon applica
 Refer to [[the requirements page|Requirements]] for a list of Neon's required dependencies.
 
 ##Initial Setup##
-Prior to building Neon from source, create a **gradle.properties** file and configure it to your Mongo and/or Spark SQL databases. Place this file in the top level NEON directory or in your user home directory. See the [gradle.properties.sample](https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample) for example file configurations. For more information on **gradle.properies**, see the [Gradle docs](http://www.gradle.org/docs/current/userguide/tutorial_this_and_that.html).
+Prior to building Neon from source, create a **gradle.properties** file and configure it to your Mongo and/or Spark SQL databases. Place this file in the top level NEON directory or in your user home directory. See the [gradle.properties.sample](https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample) for example file configurations. For more information on **gradle.properies**, see the [Gradle docs](https://docs.gradle.org/current/userguide/userguide_single.html#properties).
 
 Use the following steps to create and configure the **gradle.properties** file:
 
