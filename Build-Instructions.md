@@ -21,7 +21,7 @@ Use the following steps to create and configure the **gradle.properties** file:
     *Alternatively*: Instead of creating the **gradle.properties** file, configure the **GRADLE_OPTS** environment variable
   
 	     (Java 7) GRADLE_OPTS=-Xmx1024M -XX:MaxPermSize=512M -Dorg.gradle.daemon=true 
-             (Java 8) GRADLE_OPTS=-Xmx1024M -Dorg.gradle.daemon=true 
+	     (Java 8) GRADLE_OPTS=-Xmx1024M -Dorg.gradle.daemon=true 
 
     and pass the additional Neon properties in using the `-P` flag (when running Gradle). For example:
 
