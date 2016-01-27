@@ -4,7 +4,7 @@ Neon provides a JavaScript API, which is the simplest way to connect your softwa
 Alternatively, Neon provides web endpoints, so you can execute queries with any languages capable of making HTTP GET and POST requests.
 
 ## Build Dependencies ##
-You need to download and install the following dependencies to build and/or run Neon.
+You need to download and install the following dependencies to build and/or run Neon.  They should be added to your PATH environment variable to build from the command line.
 
 #### Java JDK ####
 Neon is a Java application and therefore requires Java JDK. Java version 7 or 8 is required.
