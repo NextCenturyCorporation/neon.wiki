@@ -21,7 +21,7 @@ The Neon framework is built on two powerful APIs:
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
-The Neon architecture is shown below.  The JavaScript client library provides access to the APIs discussed above.  The Neon server provides RESTful services that your application can call directly as well;  to see the REST API, [[click here|http://neonframework.org/neon/Neon%20RESTful%20interface.html]]
+The Neon architecture is shown below.  The JavaScript client library provides access to the APIs discussed above.  The Neon server provides RESTful services that your application can call directly as well;  to see the REST API, [[click here|https://s3.amazonaws.com/neonframework.org/neon/Neon%20RESTful%20interface.html]]
 
 ![Neon Architecture](https://github.com/NextCenturyCorporation/neon/wiki/NeonArchitecture.png)
 
