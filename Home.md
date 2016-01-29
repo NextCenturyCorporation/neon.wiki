@@ -27,7 +27,7 @@ The Neon architecture is shown below.  The JavaScript client library provides ac
 
 ## Want to See Neon Working? ##
 
-[[Click here|http://demo.neonframework.org/neon-examples/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server. Additionally, each of the dashboard components can function as a widget within the [OZONE Widget Framework][10].
+[[Click here|http://demo.neonframework.org/neon-gtd/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server.
 
 Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. Code for this example is available [here][8].
 
@@ -56,8 +56,8 @@ Copyright 2014 [Next Century Corporation][3]
 [2]: http://neonframework.org/
 [3]: http://www.nextcentury.com/
 [4]: http://www.mongodb.org/
-[5]: http://neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
-[6]: http://neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.query.Query.html
+[5]: https://s3.amazonaws.com/neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.eventing.Messenger.html
+[6]: https://s3.amazonaws.com/neonframework.org/neon/apidocs/latest/jsdocs/classes/neon.query.Query.html
 [7]: https://spark.apache.org/sql/
 [8]: https://github.com/NextCenturyCorporation/neon-gtd.git
 [9]: https://www.angularjs.org
