@@ -4,23 +4,10 @@
 
 #What's Needed#
 ####Language####
-Neon provides a JavaScript API, which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon. Using the JavaScript API is the easiest method of working with Neon, so that is the method this guide will cover.
-
-####External Dependencies####
-Additionally, there are several software dependencies needed in order to run the Neon Server. These dependencies can be found on [[the requirements page|Requirements]].
-
-####Database and Data####
-The Neon server queries against a **MongoDB** or **Spark SQL** server.
-Because MongoDB is the easiest to install and start, this guide will assume that you are using a 
-MongoDB server. Switching between the database types is easy, so if you will eventually write 
-applications for use with Spark SQL, then the material here will apply equally well. 
-
-To load an example 
-data set into your MongoDB server, go to the _neon/examples_ folder of the cloned repository and follow the instructions in [the examples README file][1].  This will create an *earthquakes* collection in the *test* database within MongoDB.
+Neon provides a [JavaScript API][2], which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon. Using the JavaScript API is the easiest method of working with Neon, so that is the method this guide will cover.  This guide assumes you have completed the [Quick Start][1].  If you have not, start there.
 
 # Starting the Neon server
-Before you can start, you'll need to [[build Neon|Build Instructions]]. Then, from your Neon source directory, 
-you can easily start the server with
+From your Neon source directory, ensure the Jetty is running.
 
     ./gradlew jettyRun
 
@@ -48,7 +35,7 @@ To start with, create a minimal Neon web page as below.  Create a directory call
     <p>Query Results:</p>
     <p id="result"></p>
 </body>
-</html>
+</html>https://github.com/NextCenturyCorporation/neon
 ```
 
 This page connects to the Neon server at http://localhost:8080/neon (which is where the
@@ -220,4 +207,5 @@ with a new one. Additonal filters can be added as long as each ones uses a diffe
 filters change, all 'filtersChanged' events are called. Neon has two other events as well:
 neon.eventing.channels.SELECTION_CHANGED and neon.eventing.channels.CONNECT_TO_HOST.
 
-[1]: https://raw.githubusercontent.com/NextCenturyCorporation/neon/master/examples/README.md
+[1]: https://github.com/NextCenturyCorporation/neon#quick-start-build-and-run-the-example
+[2]: https://s3.amazonaws.com/neonframework.org/neon/apidocs/latest/jsdocs/index.html
