@@ -32,7 +32,7 @@ The Neon architecture is shown below.  The JavaScript client library provides ac
 Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. Code for this example is available [here][8].
 
 ##Getting Started with Development with Neon##
-If you are a developer looking to get started with Neon, the best place to begin is by cloning the [Neon Git][1] repository, verifying that your development environment meets the necessary [[Requirements]] and diving into the [[developer quick start guide|Developer Quick Start Guide]], which gives instructions for creating a simple Neon application.
+If you are a developer looking to get started with Neon, you can try the [Quick Start][11] and then dive into [[Building your First Neon Application]]. 
 
 ##Documentation##
 
@@ -42,7 +42,7 @@ If you are a developer looking to get started with Neon, the best place to begin
 
 [[Deploying Neon]] - Includes instructions for deploying the Neon application to a web server.
 
-[[Developer Quick Start Guide]] - A quick tour of how to develop apps that use Neon.
+[[Building your First Neon Application]] - A quick tour of how to develop apps that use Neon.
 
 [Neon Geo Temporal Dashboard][8] - A data analysis web application that deploys alongside core Neon and demonstrates how to use the Neon JavaScript libraries to explore a data set and coordinate filters amongst multiple aggregate views.
 
@@ -62,3 +62,4 @@ Copyright 2014 [Next Century Corporation][3]
 [8]: https://github.com/NextCenturyCorporation/neon-gtd.git
 [9]: https://www.angularjs.org
 [10]: http://www.owfgoss.org/
+[11]: https://github.com/NextCenturyCorporation/neon#quick-start-build-and-run-the-example
