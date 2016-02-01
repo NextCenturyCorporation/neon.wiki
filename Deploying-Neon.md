@@ -20,11 +20,15 @@ Use the following steps to deploy Neon to a Tomcat server.
 > Note: We also assume that you have completed the steps found in Neon's [[Initial Setup|Build-Instructions#initial-setup]], which provides instructions for creating and configuring the **gradle.properties** file.
 
 1. In the **gradle.properties** file, set the **NEON_SERVER** property to the location of the Tomcat server. See the [gradle.properties.sample][4] for an example.
-1. Then, open a terminal and run the following command:
+1. Then, open a terminal and run the following command from your neon folder:
 
-        ./gradlew deployToTomcat
+    ./gradlew war
 
-1. If your Tomcat server is not running, start it by running the **bin/startup.sh** file.
+1. Copy the Neon war file to your Tomcat webapps directory.  Depending on your installation, you may need admin or sudo access to the Tomcat folders:
+
+    cp ./neon-server/build/libs/neon-1.1.0-SNAPSHOT.war [tomcat root]/webapps
+
+1. If your Tomcat server is not running, start it by running the **bin/startup.sh** file or using the appropriate service calls.
 
 The Neon library is now available at **http://\<tomcat-server>/neon/js/neon.js**, where *\<tomcat-server>* is the location set in your Tomcat instance.
 
