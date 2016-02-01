@@ -1,3 +1,5 @@
+##Deploying Neon to Tomcat##
+
 The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to download the war file from [neonframework.org][1] and run Neon in a Tomcat server. Alternatively, one can [[build and deploy|Deploying Neon#build and deploy]] the war to a local Tomcat server.
 
 Additional instructions are included for running Neon inside of an embedded Jetty server, which is ideal for development environments. 
@@ -5,10 +7,6 @@ Additional instructions are included for running Neon inside of an embedded Jett
     Note that Neon is configured by default to use CORS (Cross-Origin Resource Sharing)
     to allow easy communication with servers running on other ports/hosts.
 
-##Vagrant and Puppet##
-A CentOS server running the Neon *war* within Tomcat7 can easily be created using [Vagrant][2] with the *VagrantFile* included in the [Neon repository][5]. See the [[Running with Vagrant]] and [[Configuring with Puppet]] pages for more details.
-
-##Deploying Neon to Tomcat##
 ###Download and Deploy###
  * The latest Neon *war* file can be conveniently downloaded at [neonframework.org][1]. 
  * Once downloaded, the *war* can be copied to the Tomcat webapps folder to deploy.
@@ -36,7 +34,7 @@ You can also run the Neon framework directly from the source tree using an embed
 
         ./gradlew jettyRun
 
-Neon will be available at **http://localhost:8080/neon/js/neon.js** and the examples are available at **http://localhost:8080/neon/examples**.  The example angular application is at **http://localhost:8080/neon/examples/angular-demo/app/**. 
+Neon will be available at **http://localhost:8080/neon/js/neon.js** and the examples are available at **http://localhost:8080/neon/examples**. 
 
 When running Neon using Jetty, the Jetty server does not need to be restarted when source code changes are made. However, when you modify groovy code, you will need to recompile the code with the command, `groovy compileGroovy`, for Jetty to reload the changes.
 
