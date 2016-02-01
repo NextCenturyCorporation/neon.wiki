@@ -90,5 +90,5 @@ To use the neon-nodeps.js no dependencies file, you will need to also include an
 [7]: https://www.elastic.co/guide/en/elasticsearch/client/java-api/1.7/transport-client.html
 [8]: https://www.elastic.co/guide/en/elasticsearch/reference/1.7/modules-scripting.html
 [9]: https://www.elastic.co/guide/en/elasticsearch/reference/1.7/index-modules-shard-query-cache.html
-[10]: http://neonframework.org/neon/apidocs/latest/jsdocs/
+[10]: https://s3.amazonaws.com/neonframework.org/neon/apidocs/latest/javadocs/index.html
 [11]: https://www.elastic.co/products/elasticsearch
