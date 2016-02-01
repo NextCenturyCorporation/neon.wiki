@@ -36,6 +36,7 @@ Use the following steps to create and configure the **gradle.properties** file:
 	
 	- **sparksql.host** - Set this property to your Spark SQL Thrift server.
 
+	- **elasticsearch.host** - (New in 1.1.5) Set this property to your ElasticSearch 1.7.x server.
 
 ## Building Neon ##
 After the external dependencies are installed and you've configured the **gradle.properties** file, use the following steps to build the Neon application.
