@@ -38,7 +38,7 @@ Neon will be available at **http://localhost:8080/neon/js/neon.js** and the exam
 
 When running Neon using Jetty, the Jetty server does not need to be restarted when source code changes are made. However, when you modify groovy code, you will need to recompile the code with the command, `groovy compileGroovy`, for Jetty to reload the changes.
 
-[1]: https://neonframework.org/
+[1]: http://neonframework.org/
 [2]: http://vagrantup.com
 [3]: http://tomcat.apache.org/tomcat-7.0-doc/deployer-howto.html
 [4]: https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample
