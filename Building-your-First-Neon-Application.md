@@ -7,7 +7,7 @@
 Neon provides a [JavaScript API][2], which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon. Using the JavaScript API is the easiest method of working with Neon, so that is the method this guide will cover.  This guide assumes you have completed the [Quick Start][1].  If you have not, start there.
 
 # Starting the Neon server
-From your Neon source directory, ensure the Jetty is running.
+From your Neon source directory, ensure that Jetty is running.
 
     ./gradlew jettyRun
 
