@@ -17,7 +17,7 @@ Neon is a software platform designed to help you, as a developer, to integrate y
 
 The Neon framework is built on two powerful APIs:
 
-**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. [MongoDB][4] and [Spark SQL][7] are supported, with MongoDB support being the most stable. Check the API documentation for the [neon.query.* classes][6] for more information about data access in Neon.
+**Data Access API** – Allows users to send a query to No-SQL databases using a SQL-like language. NEON does the heavy-lifting by converting the query to a format understood by the target database. For developers using NEON, this removes the need to create database-specific constructs. This API allows database queries to be specified through a JavaScript library or a RESTful endpoint. NEON supports [MongoDB][4], [ElasticSearch][12] and [Spark SQL][7]. Check the API documentation for the [neon.query.* classes][6] for more information about data access in Neon.
 
 **Interaction API** – Provides a method for inter-widget communication between disparate widgets. Using this API, widgets can coordinate actions and visualizations based on user actions. Developers can orchestrate complex, interactive visualizations using components that are completely decoupled from each other. See the API documentation for the [neon.eventing.* classes][5] for more information about inter-widget communication.
 
@@ -27,7 +27,7 @@ The Neon architecture is shown below.  The JavaScript client library provides ac
 
 ## Want to See Neon Working? ##
 
-[[Click here|http://demo.neonframework.org/neon-gtd/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4] or an [Apache Spark][7] server.
+[[Click here|http://demo.neonframework.org/neon-gtd/app/#]].  Neon helps developers create useful data exploration applications comprised of analysis and visualization widgets.  The Neon Geo Temporal Dashboard is a sample analysis dashboard built upon the [Neon Framework][2]. It includes a number of geo-spatial and temporal data visualizations built as [AngularJS][9] directives that use the Neon framework to query and filter data served by [MongoDB][4], [ElasticSearch][12] or an [Apache Spark][7] server.
 
 Each of the widgets in the example application is independent; they do not communicate with each other directly.  Instead, the power of Neon is that the widgets set filters, get data from Neon, and receive alerts that they should update their view through Neon. Code for this example is available [here][8].
 
@@ -63,3 +63,4 @@ Copyright 2014 [Next Century Corporation][3]
 [9]: https://www.angularjs.org
 [10]: http://www.owfgoss.org/
 [11]: https://github.com/NextCenturyCorporation/neon#quick-start-build-and-run-the-example
+[12]: https://www.elastic.co/products/elasticsearch

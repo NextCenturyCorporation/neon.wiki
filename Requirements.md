@@ -27,7 +27,7 @@ While Neon uses Gradle 2.1 as its build system, you do not need to download and 
 
 ## Run-time Dependencies ##
 #### Mongo Database ####
-Neon supports Mongo and Spark SQL database systems. We recommend first time users download Mongo and configure Neon to use this database. 
+Neon supports Mongo, ElasticSearch, and Spark SQL database systems. We recommend first time users download Mongo and configure Neon to use this database. 
  * [Install MongoDB](http://docs.mongodb.org/manual/installation/).
 
 ####Spark SQL Database \(optional)####
@@ -37,7 +37,7 @@ Neon also supports Spark database systems via the Hiveserver2 Thrift API. Instal
  * Neon has been tested against stock builds of Spark 1.1 through 1.5.  If you have modified the stock build for a particular version of the Hadoop or Hive libraries, you may need to modify the version strings in _neon/gradle/versions.gradle_ or the dependencies in _neon/gradle/sharedDependencies.gradle_ and _neon/neon-server/gradle/sparkSQLDependencies.gradle_ and recompile.
 
 ####Elasticsearch####
-An experimental [Elasticsearch][11] (ES) connector is included in version 1.1.5.  1.1.5 will provide a basic capability to execute Neon queries against an Elasticsearch cluster with a few limitations and requirements on the ElsaticSearch node. The initial capability is compatible with ES 1.7.x. ES 2.X support will follow in later builds.  Installation instructions for ES are found [here][6].
+An experimental [Elasticsearch][11] (ES) connector is included in version 1.1.5.  1.1.5 will provide a basic capability to execute Neon queries against an Elasticsearch cluster with a few limitations and requirements on the ElasticSearch node. The initial capability is compatible with ES 1.7.x. ES 2.X support will follow in later builds.  Installation instructions for ES are found [here][6].
 
 #####Requirements for the Neon ES connector:#####
 Neon uses a [Transport Client][7] to query ES.  Transport Clients typically run against ports in the 9300-9400 range with 9300 being the default.  The ES node to which Neon communicates must allow UDP and TCP traffic on that port for the connection to work properly.

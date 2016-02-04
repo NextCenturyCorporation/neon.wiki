@@ -7,7 +7,7 @@ The following build instructions are designed to help you build the Neon applica
 Refer to [[the requirements page|Requirements]] for a list of Neon's required dependencies.
 
 ##Initial Setup##
-Prior to building Neon from source, create a **gradle.properties** file and configure it to your Mongo and/or Spark SQL databases. Place this file in the top level NEON directory or in your user home directory. See the [gradle.properties.sample](https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample) for example file configurations. For more information on **gradle.properies**, see the [Gradle docs](https://docs.gradle.org/current/userguide/userguide_single.html#properties).
+Prior to building Neon from source, create a **gradle.properties** file and configure it to your Mongo, ElasticSearch, and/or Spark SQL databases. Place this file in the top level NEON directory or in your user home directory. See the [gradle.properties.sample](https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample) for example file configurations. For more information on **gradle.properies**, see the [Gradle docs](https://docs.gradle.org/current/userguide/userguide_single.html#properties).
 
 Use the following steps to create and configure the **gradle.properties** file:
 
@@ -61,9 +61,9 @@ Additional Gradle commands are available to test the Neon source code. The follo
 
 	- `./gradlew acceptanceTest` - Runs end-to-end acceptance tests. (Requires Mongo) 
 
-	- `./gradlew integrationTest` - Runs integration tests against the existing data sources. (Requires Mongo and Spark SQL)  
+	- `./gradlew integrationTest` - Runs integration tests against the existing data sources. (Requires Mongo, ElasticSearch, and Spark SQL)  
 
-	- `./gradlew gatling` - Runs multi-user concurrency tests. (Requires Mongo and Spark SQL) 
+	- `./gradlew gatling` - Runs multi-user concurrency tests. (Requires Mongo, ElasticSearch, and Spark SQL) 
 
 [1]: http://neonframework.org
 [2]: http://www.oracle.com/technetwork/java/javase/downloads/jdk7-downloads-1880260.html
