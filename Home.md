@@ -50,7 +50,7 @@ Visit the [Neon Framework Website][2] to view the APIs that Neon provides or dow
 
 For support or other questions, email the Neon team: **neon-support@nextcentury.com**
 
-Copyright 2014 [Next Century Corporation][3]
+Copyright 2016 [Next Century Corporation][3]
 
 [1]: https://github.com/NextCenturyCorporation/neon.git
 [2]: http://neonframework.org/
