@@ -2,7 +2,7 @@
 
 ### Version 1.1.5 ###
 
-New wigets, linking to outside applications, performance improvements, ElasticSearch support, and more.
+New widgets, linking to outside applications, performance improvements, ElasticSearch support, and more.
 
  * ElasticSearch support!  In addition to MongoDB and SparkSQL, Neon can access ElasticSearch indexes
  * Themes:  Change the color scheme between light and dark backgrounds.  Changing the CSS will allow more colors.
