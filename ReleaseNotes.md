@@ -1,5 +1,23 @@
 ## Release Notes ##
 
+### Version 1.2.0 ###
+
+Completes some of the functionality began in v1.1.5, updates a number of development tools and dependencies, corrects various minor visualization issues, and includes a major refactoring of Neon-GTD.  Additionally, the [neon-gtd-dev-1.2.1.war](https://s3.amazonaws.com/neonframework.org/neon-gtd/versions/1.2.1/neon-gtd-dev-1.2.1.war) includes sample [OWF](https://github.com/ozoneplatform/owf-framework) widgets created from the Neon-GTD visualizations.
+
+* Neon Enhancements
+  * Improved handling of various Elasticsearch queries
+  * Removal of any requirements on Elasticsearch to have groovy scripting enabled
+  * Removal of Scala and Gatling dependencies from Neon core.  These existed to support a set of performance tests.   These tests have been deprecated and replace by a more realistic performance scenario at https://github.com/NextCenturyCorporation/neon-perf
+* Neon-GTD Enhancements:
+  * Refactored application directory structure to use a more robust component-based layout vs. a file-type layout
+  * Fixed numerous minor issues with visualization options
+  * Various visualization directives have been collapsed into a single-layer or multi-layer directive which use custom controllers to handle query management and rendering options.  Thus, there's is a controller for each previous visualization directive. 
+* OWF Widgets
+  * neon-gtd-dev-1.2.0.war includes OWF widgets built for the [DI2E Plugfest](http://di2eplugfest.org/) that demonstrate the use of Neon in OWF
+  * Widgets pull their default data bindings from the same config.yaml or config.json file used by the stand-alone Neon-GTD using the current OWF dashboard name
+  * Once rendered, any changes to widget bindings are stored as OWF Preferences to persist across OWF sessions
+  * A "clear filters on load" widget is included and should be added to any OWF dashboards to prevent one dashboard from interfering with filters on another
+
 ### Version 1.1.5 ###
 
 New widgets, linking to outside applications, performance improvements, ElasticSearch support, and more.
