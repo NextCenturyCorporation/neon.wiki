@@ -1,5 +1,13 @@
 ## Release Notes ##
 
+### Version 1.3.0 ###
+
+This version adds Elasticsearch 2.x support to Neon. Because of the way the Elasticsearch Java API works, Elasticsearch 1.x and 2.x support can not be compiled into the same build. By default, Neon builds with support for Elasticsearch 2.x, but that can be changed by setting the Gradle property useElasticsearch1 to true.
+
+This version also adds a property service that can be used by client applications for simple key-value storage. The property service can be configured to use Derby (the default), Elasticsearch, or MongoDB to store the data, allowing client applications to store data without being tied to a specific database.
+
+Finally, this version brings improvements for third party developers, including TypeScript definitions.
+
 ### Version 1.2.0 ###
 
 Completes some of the functionality began in v1.1.5, updates a number of development tools and dependencies, corrects various minor visualization issues, and includes a major refactoring of Neon-GTD.  Additionally, the [neon-gtd-dev-1.2.1.war](https://s3.amazonaws.com/neonframework.org/neon-gtd/versions/1.2.1/neon-gtd-dev-1.2.1.war) includes sample [OWF](https://github.com/ozoneplatform/owf-framework) widgets created from the Neon-GTD visualizations.
