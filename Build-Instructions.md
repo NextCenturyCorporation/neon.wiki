@@ -3,10 +3,10 @@ The following build instructions are designed to help you build the Neon applica
 
     The build instructions assume the developer is running on a Linux operating system.
 
-##Dependencies##
+## Dependencies ##
 Refer to [[the requirements page|Requirements]] for a list of Neon's required dependencies.
 
-##Initial Setup##
+## Initial Setup ##
 Prior to building Neon from source, create a **gradle.properties** file and configure it to your Mongo, ElasticSearch, and/or Spark SQL databases. Place this file in the top level NEON directory or in your user home directory. See the [gradle.properties.sample](https://github.com/NextCenturyCorporation/neon/blob/master/gradle.properties.sample) for example file configurations. For more information on **gradle.properies**, see the [Gradle docs](https://docs.gradle.org/current/userguide/userguide_single.html#properties).
 
 Use the following steps to create and configure the **gradle.properties** file:
@@ -49,7 +49,7 @@ After the external dependencies are installed and you've configured the **gradle
 
 This command compiles the source code, runs the unit tests, executes static code quality checks and builds the **neon.war** file. The WAR file is added to the **neon-server/build/libs** directory. 
 
-###Now you're ready to run Neon!###
+### Now you're ready to run Neon! ###
 
 Proceed to the [Deploying Neon](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon) page for deployment instructions for [running Neon in a Jetty](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon#running-neon-in-jetty) container (best for development environments) or in a [Tomcat](https://github.com/NextCenturyCorporation/neon/wiki/Deploying-Neon#deploying-neon-to-tomcat) container (best for production environments).
 
