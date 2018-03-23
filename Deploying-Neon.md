@@ -1,4 +1,4 @@
-##Deploying Neon to Tomcat##
+## Deploying Neon to Tomcat ##
 
 The **neon.war** file can be deployed in a web server. The easiest, and recommended, deployment method is to download the war file from [neonframework.org][1] and run Neon in a Tomcat server. Alternatively, one can [[build and deploy|Deploying Neon#build and deploy]] the war to a local Tomcat server.
 
@@ -7,12 +7,12 @@ Additional instructions are included for running Neon inside of an embedded Jett
     Note that Neon is configured by default to use CORS (Cross-Origin Resource Sharing)
     to allow easy communication with servers running on other ports/hosts.
 
-###Download and Deploy###
+### Download and Deploy ###
  * The latest Neon *war* file can be conveniently downloaded at [neonframework.org][1]. 
  * Once downloaded, the *war* can be copied to the Tomcat webapps folder to deploy.
    * For Help deploying a *war* file to a Tomcat server, refer to the [Tomcat webapp how-to guide][3].
 
-###Build and Deploy###
+### Build and Deploy ###
 Use the following steps to deploy Neon to a Tomcat server.
  
 > Note: These instructions assume that your system has Tomcat installed. If you do not have Tomcat installed, read the "Tomcat" section under Neon's [[External Dependencies|Build Instructions#external dependencies]] in the Build Instructions.
@@ -32,7 +32,7 @@ Use the following steps to deploy Neon to a Tomcat server.
 
 The Neon library is now available at **http://\<tomcat-server>/neon/js/neon.js**, where *\<tomcat-server>* is the location set in your Tomcat instance.
 
-##Running Neon in Jetty##
+## Running Neon in Jetty ##
 
 You can also run the Neon framework directly from the source tree using an embedded Jetty server. The Jetty server is available through Gradle. Run Neon in Jetty by executing the following command:
 
