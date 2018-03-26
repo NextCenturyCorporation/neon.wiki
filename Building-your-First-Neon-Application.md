@@ -1,9 +1,9 @@
-####This guide will walk you through creating a simple Neon application.####
+#### This guide will walk you through creating a simple Neon application. ####
 
 --
 
-#What's Needed#
-####Language####
+# What's Needed #
+#### Language ####
 Neon provides a [JavaScript API][2], which is the quickest and easiest way to query the Neon server. Alternatively, the Neon server provides web endpoints, so any language capable of executing HTTP GET and POST requests can work with Neon. Using the JavaScript API is the easiest method of working with Neon, so that is the method this guide will cover.  This guide assumes you have completed the [Quick Start][1].  If you have not, start there.
 
 # Starting the Neon server
